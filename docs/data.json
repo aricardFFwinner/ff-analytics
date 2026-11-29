@@ -296,9 +296,8 @@
      "this_week_opp": "vs NO",
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
-     "weather_str": "8°C 風4m/s 雨100%",
-     "wind_warn": false,
      "next_week_opp": "@ CLE",
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.97,
       "snap_avg": 0.97,
@@ -835,7 +834,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2,
+     "next_implied_total": 22.5,
      "opp": {
       "snap": 0.89,
       "snap_avg": 0.89,
@@ -1127,7 +1126,7 @@
      "pro_team": "GB",
      "injury_status": "OUT",
      "lineup_slot": "BE",
-     "percent_owned": 89.76,
+     "percent_owned": 89.75,
      "total_points": 43.8,
      "avg_points": 14.6,
      "proj_total": 94.7,
@@ -1371,7 +1370,7 @@
      "kickoff_jst": "木 10:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ NO",
-     "next_implied_total": 25.5,
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.15,
       "snap_avg": 0.43,
@@ -1638,8 +1637,6 @@
      "this_week_opp": "vs CAR",
      "kickoff_jst": "火 10:15",
      "venue_str": "屋外/天然芝",
-     "weather_str": "17°C 風2m/s 雨6%",
-     "wind_warn": false,
      "implied_total": 23.3,
      "game_ou": 43.6,
      "opp_implied": 20.3,
@@ -1911,9 +1908,8 @@
      "this_week_opp": "vs NO",
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
-     "weather_str": "8°C 風4m/s 雨100%",
-     "wind_warn": false,
      "next_week_opp": "@ CLE",
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -2182,7 +2178,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2
+     "next_implied_total": 22.5
     },
     {
      "id": 4685278,
@@ -2436,7 +2432,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs JAX",
-     "next_implied_total": 26.5,
+     "next_implied_total": 26.6,
      "opp": {
       "snap": 0.8,
       "snap_avg": 0.695,
@@ -2705,7 +2701,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs JAX",
-     "next_implied_total": 26.5,
+     "next_implied_total": 26.6,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -2973,7 +2969,7 @@
      "kickoff_jst": "木 10:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ NO",
-     "next_implied_total": 25.5,
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.98,
       "snap_avg": 0.965,
@@ -3242,7 +3238,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs JAX",
-     "next_implied_total": 26.5,
+     "next_implied_total": 26.6,
      "opp": {
       "snap": 0.09,
       "snap_avg": 0.51,
@@ -3518,18 +3514,18 @@
       "season": 2026
      },
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2
+     "next_implied_total": 22.5
     },
     {
      "id": 4426385,
      "name": "Zach Charbonnet",
      "position": "RB",
      "pro_team": "SEA",
-     "injury_status": "QUESTIONABLE",
+     "injury_status": "ACTIVE",
      "lineup_slot": "BE",
-     "percent_owned": 80.03,
-     "total_points": 26.0,
-     "avg_points": 6.5,
+     "percent_owned": 80.02,
+     "total_points": 30.6,
+     "avg_points": 7.65,
      "proj_total": 91.97,
      "proj_avg": 13.14,
      "weekly_proj": {
@@ -3537,7 +3533,7 @@
       "11": 0.0
      },
      "weekly_actual": {
-      "12": 1.1
+      "12": 5.7
      },
      "opponents": {
       "1": "NE",
@@ -3770,11 +3766,9 @@
      "this_week_opp": "@ SF",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "weather_str": "19°C 風5m/s 雨4%",
-     "wind_warn": false,
-     "implied_total": 21.2,
-     "game_ou": 37.8,
-     "opp_implied": 16.6,
+     "implied_total": 26.6,
+     "game_ou": 39.3,
+     "opp_implied": 12.7,
      "next_week_opp": "vs DAL",
      "opp": {
       "snap": 0.72,
@@ -4112,7 +4106,7 @@
      "pro_team": "DET",
      "injury_status": "ACTIVE",
      "lineup_slot": "RB",
-     "percent_owned": 99.95,
+     "percent_owned": 99.94,
      "total_points": 329.4,
      "avg_points": 29.95,
      "proj_total": 180.73,
@@ -4357,7 +4351,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ ATL",
-     "next_implied_total": 27.2,
+     "next_implied_total": 27.3,
      "opp": {
       "snap": 0.75,
       "snap_avg": 0.745,
@@ -5159,6 +5153,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CLE",
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.59,
       "snap_avg": 0.59,
@@ -5426,7 +5421,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "vs GB",
-     "next_implied_total": 20.0,
+     "next_implied_total": 19.9,
      "opp": {
       "snap": 0.86,
       "snap_avg": 0.86,
@@ -5961,6 +5956,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CLE",
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.97,
       "snap_avg": 0.87,
@@ -6231,9 +6227,9 @@
       "to_g": 1.1,
       "season": 2026
      },
-     "implied_total": 21.2,
-     "game_ou": 37.8,
-     "opp_implied": 16.6,
+     "implied_total": 26.6,
+     "game_ou": 39.3,
+     "opp_implied": 12.7,
      "next_week_opp": "vs DAL"
     },
     {
@@ -6492,7 +6488,8 @@
       "to_g": 2.1,
       "season": 2026
      },
-     "next_week_opp": "vs CAR"
+     "next_week_opp": "vs CAR",
+     "next_implied_total": 24.0
     },
     {
      "id": 4432620,
@@ -6746,7 +6743,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CHI",
-     "next_implied_total": 23.0,
+     "next_implied_total": 23.1,
      "opp": {
       "snap": 0.82,
       "snap_avg": 0.795,
@@ -7534,7 +7531,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2,
+     "next_implied_total": 22.5,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -8068,7 +8065,7 @@
      "kickoff_jst": "木 10:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ NO",
-     "next_implied_total": 25.5,
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 1.0,
       "snap_avg": 0.975,
@@ -8913,7 +8910,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ ATL",
-     "next_implied_total": 27.2,
+     "next_implied_total": 27.3,
      "opp": {
       "snap": 0.86,
       "snap_avg": 0.825,
@@ -8937,8 +8934,8 @@
      "injury_status": "ACTIVE",
      "lineup_slot": "TE",
      "percent_owned": 99.88,
-     "total_points": 188.2,
-     "avg_points": 15.68,
+     "total_points": 189.6,
+     "avg_points": 15.8,
      "proj_total": 89.35,
      "proj_avg": 14.89,
      "weekly_proj": {
@@ -8946,7 +8943,7 @@
       "11": 13.1
      },
      "weekly_actual": {
-      "12": 1.9,
+      "12": 3.3,
       "11": 14.8
      },
      "opponents": {
@@ -9180,9 +9177,9 @@
      "this_week_opp": "vs WAS",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 17.4,
-     "game_ou": 41.0,
-     "opp_implied": 23.6,
+     "implied_total": 15.3,
+     "game_ou": 34.3,
+     "opp_implied": 19.0,
      "next_week_opp": "vs PHI",
      "opp": {
       "snap": 0.8,
@@ -9984,9 +9981,9 @@
      "this_week_opp": "vs SEA",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 16.6,
-     "game_ou": 37.8,
-     "opp_implied": 21.2,
+     "implied_total": 12.7,
+     "game_ou": 39.3,
+     "opp_implied": 26.6,
      "next_week_opp": "@ NYG",
      "opp": {
       "snap": 0.43,
@@ -10254,7 +10251,7 @@
      "kickoff_jst": "木 10:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ NO",
-     "next_implied_total": 25.5,
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.83,
       "snap_avg": 0.835,
@@ -10522,7 +10519,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CHI",
-     "next_implied_total": 23.0,
+     "next_implied_total": 23.1,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -11338,7 +11335,7 @@
      "pro_team": "HOU",
      "injury_status": "ACTIVE",
      "lineup_slot": "BE",
-     "percent_owned": 86.25,
+     "percent_owned": 86.24,
      "total_points": 67.8,
      "avg_points": 9.69,
      "proj_total": 75.88,
@@ -11583,7 +11580,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2,
+     "next_implied_total": 22.5,
      "opp": {
       "snap": 0.73,
       "snap_avg": 0.73,
@@ -12370,9 +12367,9 @@
      "this_week_opp": "@ ARI",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 23.6,
-     "game_ou": 41.0,
-     "opp_implied": 17.4,
+     "implied_total": 19.0,
+     "game_ou": 34.3,
+     "opp_implied": 15.3,
      "next_week_opp": "@ TEN",
      "opp": {
       "snap": 0.66,
@@ -12684,6 +12681,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs CAR",
+     "next_implied_total": 24.0,
      "opp": {
       "snap": 0.81,
       "snap_avg": 0.81,
@@ -13508,7 +13506,7 @@
      "pro_team": "BUF",
      "injury_status": "ACTIVE",
      "lineup_slot": "QB",
-     "percent_owned": 99.91,
+     "percent_owned": 99.9,
      "total_points": 238.72,
      "avg_points": 21.7,
      "proj_total": 136.76,
@@ -14020,7 +14018,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs JAX",
-     "next_implied_total": 26.5,
+     "next_implied_total": 26.6,
      "opp": {
       "snap": 0.49,
       "snap_avg": 0.475,
@@ -14043,7 +14041,7 @@
      "pro_team": "GB",
      "injury_status": "QUESTIONABLE",
      "lineup_slot": "WR",
-     "percent_owned": 97.3,
+     "percent_owned": 97.29,
      "total_points": 200.1,
      "avg_points": 18.19,
      "proj_total": 96.35,
@@ -14287,7 +14285,7 @@
      "kickoff_jst": "木 10:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ NO",
-     "next_implied_total": 25.5,
+     "next_implied_total": 25.6,
      "opp": {
       "snap": 0.57,
       "snap_avg": 0.71,
@@ -14555,7 +14553,7 @@
      "kickoff_jst": "土 05:00",
      "venue_str": "屋外",
      "next_week_opp": "vs HOU",
-     "next_implied_total": 19.2,
+     "next_implied_total": 19.4,
      "opp": {
       "snap": 0.67,
       "snap_avg": 0.675,
@@ -14825,6 +14823,7 @@
      "game_ou": 43.6,
      "opp_implied": 23.3,
      "next_week_opp": "@ MIN",
+     "next_implied_total": 18.9,
      "opp": {
       "snap": 0.82,
       "snap_avg": 0.83,
@@ -15092,7 +15091,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CHI",
-     "next_implied_total": 23.0
+     "next_implied_total": 23.1
     },
     {
      "id": 4431459,
@@ -15635,7 +15634,7 @@
      "pro_team": "NO",
      "injury_status": "ACTIVE",
      "lineup_slot": "BE",
-     "percent_owned": 66.49,
+     "percent_owned": 66.48,
      "total_points": 32.8,
      "avg_points": 8.2,
      "proj_total": 72.2,
@@ -15880,7 +15879,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "vs GB",
-     "next_implied_total": 20.0,
+     "next_implied_total": 19.9,
      "opp": {
       "snap": 0.5,
       "snap_avg": 0.5,
@@ -16147,9 +16146,9 @@
      "this_week_opp": "vs SEA",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 16.6,
-     "game_ou": 37.8,
-     "opp_implied": 21.2,
+     "implied_total": 12.7,
+     "game_ou": 39.3,
+     "opp_implied": 26.6,
      "next_week_opp": "@ NYG",
      "opp": {
       "snap": 0.57,
@@ -16423,7 +16422,7 @@
       "season": 2026
      },
      "next_week_opp": "@ CHI",
-     "next_implied_total": 23.0
+     "next_implied_total": 23.1
     }
    ]
   },
@@ -16718,9 +16717,9 @@
      "this_week_opp": "@ CLE",
      "kickoff_jst": "月 10:20",
      "venue_str": "屋外/天然芝",
-     "implied_total": 15.9,
-     "game_ou": 38.0,
-     "opp_implied": 22.1,
+     "implied_total": 15.6,
+     "game_ou": 37.3,
+     "opp_implied": 21.7,
      "next_week_opp": "BYE",
      "opp": {
       "snap": 0.84,
@@ -17790,7 +17789,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ ATL",
-     "next_implied_total": 27.2,
+     "next_implied_total": 27.3,
      "opp": {
       "snap": 0.94,
       "snap_avg": 0.925,
@@ -18058,7 +18057,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ CHI",
-     "next_implied_total": 23.0,
+     "next_implied_total": 23.1,
      "opp": {
       "snap": 0.43,
       "snap_avg": 0.565,
@@ -18325,9 +18324,9 @@
      "this_week_opp": "vs SEA",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 16.6,
-     "game_ou": 37.8,
-     "opp_implied": 21.2,
+     "implied_total": 12.7,
+     "game_ou": 39.3,
+     "opp_implied": 26.6,
      "next_week_opp": "@ NYG",
      "opp": {
       "snap": 0.89,
@@ -18596,7 +18595,7 @@
      "kickoff_jst": "土 05:00",
      "venue_str": "屋外",
      "next_week_opp": "vs MIA",
-     "next_implied_total": 27.5,
+     "next_implied_total": 26.9,
      "opp": {
       "snap": 0.66,
       "snap_avg": 0.755,
@@ -18619,7 +18618,7 @@
      "pro_team": "KC",
      "injury_status": "ACTIVE",
      "lineup_slot": "RB",
-     "percent_owned": 92.75,
+     "percent_owned": 92.74,
      "total_points": 139.8,
      "avg_points": 12.71,
      "proj_total": 65.91,
@@ -18888,8 +18887,8 @@
      "injury_status": "ACTIVE",
      "lineup_slot": "QB",
      "percent_owned": 96.27,
-     "total_points": 154.56,
-     "avg_points": 17.17,
+     "total_points": 154.9,
+     "avg_points": 17.21,
      "proj_total": 141.06,
      "proj_avg": 20.15,
      "weekly_proj": {
@@ -18897,7 +18896,7 @@
       "11": 19.56
      },
      "weekly_actual": {
-      "12": 1.54,
+      "12": 1.88,
       "11": 17.06
      },
      "opponents": {
@@ -19131,9 +19130,9 @@
      "this_week_opp": "@ ARI",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 23.6,
-     "game_ou": 41.0,
-     "opp_implied": 17.4,
+     "implied_total": 19.0,
+     "game_ou": 34.3,
+     "opp_implied": 15.3,
      "next_week_opp": "@ TEN",
      "opp": {
       "snap": 1.0,
@@ -19402,6 +19401,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "vs CAR",
+     "next_implied_total": 24.0,
      "opp": {
       "snap": 0.51,
       "snap_avg": 0.51,
@@ -19935,7 +19935,8 @@
      "this_week_opp": "vs ATL",
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
-     "next_week_opp": "vs CAR"
+     "next_week_opp": "vs CAR",
+     "next_implied_total": 24.0
     },
     {
      "id": -16019,
@@ -20446,9 +20447,9 @@
      "this_week_opp": "vs SEA",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 16.6,
-     "game_ou": 37.8,
-     "opp_implied": 21.2,
+     "implied_total": 12.7,
+     "game_ou": 39.3,
+     "opp_implied": 26.6,
      "next_week_opp": "@ NYG",
      "opp": {
       "snap": 0.74,
@@ -20516,8 +20517,8 @@
      "injury_status": "ACTIVE",
      "lineup_slot": "RB",
      "percent_owned": 99.92,
-     "total_points": 233.6,
-     "avg_points": 21.24,
+     "total_points": 234.7,
+     "avg_points": 21.34,
      "proj_total": 138.2,
      "proj_avg": 19.74,
      "weekly_proj": {
@@ -20525,7 +20526,7 @@
       "11": 19.81
      },
      "weekly_actual": {
-      "12": 6.4,
+      "12": 7.5,
       "11": 14.2
      },
      "opponents": {
@@ -20759,9 +20760,9 @@
      "this_week_opp": "vs SEA",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 16.6,
-     "game_ou": 37.8,
-     "opp_implied": 21.2,
+     "implied_total": 12.7,
+     "game_ou": 39.3,
+     "opp_implied": 26.6,
      "next_week_opp": "@ NYG",
      "opp": {
       "snap": 0.65,
@@ -20786,8 +20787,8 @@
      "injury_status": "ACTIVE",
      "lineup_slot": "WR",
      "percent_owned": 99.92,
-     "total_points": 265.86,
-     "avg_points": 24.17,
+     "total_points": 285.16,
+     "avg_points": 25.92,
      "proj_total": 147.99,
      "proj_avg": 21.14,
      "weekly_proj": {
@@ -20795,7 +20796,7 @@
       "11": 0.0
      },
      "weekly_actual": {
-      "12": 2.7
+      "12": 22.0
      },
      "opponents": {
       "1": "NE",
@@ -21028,9 +21029,9 @@
      "this_week_opp": "@ SF",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 21.2,
-     "game_ou": 37.8,
-     "opp_implied": 16.6,
+     "implied_total": 26.6,
+     "game_ou": 39.3,
+     "opp_implied": 12.7,
      "next_week_opp": "vs DAL",
      "opp": {
       "snap": 0.75,
@@ -21298,9 +21299,9 @@
      "this_week_opp": "vs WAS",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 17.4,
-     "game_ou": 41.0,
-     "opp_implied": 23.6,
+     "implied_total": 15.3,
+     "game_ou": 34.3,
+     "opp_implied": 19.0,
      "next_week_opp": "vs PHI",
      "opp": {
       "snap": 0.19,
@@ -21324,7 +21325,7 @@
      "pro_team": "LV",
      "injury_status": "QUESTIONABLE",
      "lineup_slot": "BE",
-     "percent_owned": 99.81,
+     "percent_owned": 99.8,
      "total_points": 149.8,
      "avg_points": 18.73,
      "proj_total": 80.94,
@@ -21567,9 +21568,9 @@
      "this_week_opp": "@ CLE",
      "kickoff_jst": "月 10:20",
      "venue_str": "屋外/天然芝",
-     "implied_total": 15.9,
-     "game_ou": 38.0,
-     "opp_implied": 22.1,
+     "implied_total": 15.6,
+     "game_ou": 37.3,
+     "opp_implied": 21.7,
      "next_week_opp": "BYE",
      "opp": {
       "snap": 0.19,
@@ -21860,7 +21861,7 @@
      "pro_team": "CAR",
      "injury_status": "ACTIVE",
      "lineup_slot": "WR",
-     "percent_owned": 97.93,
+     "percent_owned": 97.92,
      "total_points": 150.1,
      "avg_points": 15.01,
      "proj_total": 97.64,
@@ -22107,6 +22108,7 @@
      "game_ou": 43.6,
      "opp_implied": 23.3,
      "next_week_opp": "@ MIN",
+     "next_implied_total": 18.9,
      "opp": {
       "snap": 0.83,
       "snap_avg": 0.815,
@@ -22129,7 +22131,7 @@
      "pro_team": "TB",
      "injury_status": "ACTIVE",
      "lineup_slot": "BE",
-     "percent_owned": 90.02,
+     "percent_owned": 89.99,
      "total_points": 81.8,
      "avg_points": 10.22,
      "proj_total": 71.66,
@@ -22648,7 +22650,7 @@
       "season": 2026
      },
      "next_week_opp": "vs MIA",
-     "next_implied_total": 27.5
+     "next_implied_total": 26.9
     },
     {
      "id": 2473037,
@@ -22658,8 +22660,8 @@
      "injury_status": "ACTIVE",
      "lineup_slot": "K",
      "percent_owned": 51.69,
-     "total_points": 78.0,
-     "avg_points": 7.09,
+     "total_points": 83.0,
+     "avg_points": 7.55,
      "proj_total": 53.43,
      "proj_avg": 7.63,
      "weekly_proj": {
@@ -22667,7 +22669,7 @@
       "11": 0.0
      },
      "weekly_actual": {
-      "12": 1.0
+      "12": 6.0
      },
      "opponents": {
       "1": "NE",
@@ -22900,9 +22902,9 @@
      "this_week_opp": "@ SF",
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外/天然芝",
-     "implied_total": 21.2,
-     "game_ou": 37.8,
-     "opp_implied": 16.6,
+     "implied_total": 26.6,
+     "game_ou": 39.3,
+     "opp_implied": 12.7,
      "next_week_opp": "vs DAL"
     },
     {
@@ -23180,7 +23182,7 @@
      "pro_team": "DET",
      "injury_status": "ACTIVE",
      "lineup_slot": "BE",
-     "percent_owned": 88.55,
+     "percent_owned": 88.54,
      "total_points": 203.96,
      "avg_points": 18.54,
      "proj_total": 121.23,
@@ -23425,7 +23427,7 @@
      "kickoff_jst": "金 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ ATL",
-     "next_implied_total": 27.2,
+     "next_implied_total": 27.3,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -23689,10 +23691,11 @@
      "this_week_opp": "vs LV",
      "kickoff_jst": "月 10:20",
      "venue_str": "屋外/天然芝",
-     "implied_total": 22.1,
-     "game_ou": 38.0,
-     "opp_implied": 15.9,
+     "implied_total": 21.7,
+     "game_ou": 37.3,
+     "opp_implied": 15.6,
      "next_week_opp": "vs CIN",
+     "next_implied_total": 19.7,
      "opp": {
       "snap": 0.47,
       "snap_avg": 0.405,
@@ -24227,7 +24230,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "ドーム",
      "next_week_opp": "@ PIT",
-     "next_implied_total": 22.2,
+     "next_implied_total": 22.5,
      "opp": {
       "snap": 0.44,
       "snap_avg": 0.44,
@@ -24250,7 +24253,7 @@
      "pro_team": "CLE",
      "injury_status": "ACTIVE",
      "lineup_slot": "TE",
-     "percent_owned": 91.9,
+     "percent_owned": 91.93,
      "total_points": 118.4,
      "avg_points": 11.84,
      "proj_total": 72.37,
@@ -24491,10 +24494,11 @@
      "this_week_opp": "vs LV",
      "kickoff_jst": "月 10:20",
      "venue_str": "屋外/天然芝",
-     "implied_total": 22.1,
-     "game_ou": 38.0,
-     "opp_implied": 15.9,
+     "implied_total": 21.7,
+     "game_ou": 37.3,
+     "opp_implied": 15.6,
      "next_week_opp": "vs CIN",
+     "next_implied_total": 19.7,
      "opp": {
       "snap": 0.87,
       "snap_avg": 0.855,
@@ -24761,9 +24765,9 @@
      "this_week_opp": "vs NE",
      "kickoff_jst": "月 06:05",
      "venue_str": "ドーム/人工芝",
-     "implied_total": 18.0,
-     "game_ou": 43.5,
-     "opp_implied": 25.5,
+     "implied_total": 14.3,
+     "game_ou": 46.8,
+     "opp_implied": 32.5,
      "next_week_opp": "@ TB"
     }
    ]
@@ -24778,7 +24782,7 @@
     "pro_team": "LAR",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 83.02,
+    "percent_owned": 83.01,
     "total_points": 166.22,
     "avg_points": 15.11,
     "proj_total": 97.03,
@@ -25026,7 +25030,7 @@
     "pro_team": "MIN",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 73.55,
+    "percent_owned": 73.54,
     "total_points": 204.32,
     "avg_points": 17.03,
     "proj_total": 113.02,
@@ -25251,6 +25255,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.9,
      "snap_avg": 0.9,
@@ -25745,7 +25750,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -25768,7 +25773,7 @@
     "pro_team": "CAR",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 71.22,
+    "percent_owned": 71.18,
     "total_points": 170.64,
     "avg_points": 17.06,
     "proj_total": 108.16,
@@ -25994,6 +25999,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -26240,9 +26246,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.17,
@@ -26491,7 +26497,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -26514,7 +26520,7 @@
     "pro_team": "CLE",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 51.73,
+    "percent_owned": 51.74,
     "total_points": 139.32,
     "avg_points": 15.48,
     "proj_total": 114.09,
@@ -26736,10 +26742,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 1.0,
      "snap_avg": 0.97,
@@ -27231,9 +27238,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 1.0,
@@ -27481,9 +27488,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 1.0,
@@ -28227,6 +28234,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -28249,7 +28257,7 @@
     "pro_team": "TB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 20.66,
+    "percent_owned": 20.67,
     "total_points": 69.96,
     "avg_points": 9.99,
     "proj_total": 97.19,
@@ -28744,7 +28752,7 @@
     "pro_team": "NYG",
     "injury_status": "INJURY_RESERVE",
     "lineup_slot": "",
-    "percent_owned": 19.46,
+    "percent_owned": 19.47,
     "total_points": 27.4,
     "avg_points": 13.7,
     "proj_total": 0.0,
@@ -28985,40 +28993,6 @@
     "blend_ppg": 12.47
    },
    {
-    "id": 8439,
-    "name": "Aaron Rodgers",
-    "position": "QB",
-    "pro_team": "None",
-    "injury_status": "ACTIVE",
-    "lineup_slot": "",
-    "percent_owned": 18.96,
-    "total_points": 148.74,
-    "avg_points": 14.87,
-    "proj_total": 0.0,
-    "proj_avg": 0.0,
-    "weekly_proj": {
-     "12": 0.0
-    },
-    "weekly_actual": {},
-    "opponents": {},
-    "pos_rank": 18,
-    "is_rookie": false,
-    "opp": {
-     "snap": 1.0,
-     "snap_avg": 0.91,
-     "ts": 0.0,
-     "ts_avg": 0.0,
-     "wopr_avg": 0.0,
-     "wtd_avg": 3.5,
-     "rz2": 0,
-     "ppg3": 12.16,
-     "xfp3": 14.9,
-     "trend": "→",
-     "games": 10
-    },
-    "blend_ppg": 13.47
-   },
-   {
     "id": 3912547,
     "name": "Sam Darnold",
     "position": "QB",
@@ -29026,15 +29000,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 18.93,
-    "total_points": 98.48,
-    "avg_points": 12.31,
+    "total_points": 107.32,
+    "avg_points": 13.42,
     "proj_total": 90.8,
     "proj_avg": 12.97,
     "weekly_proj": {
      "12": 12.09
     },
     "weekly_actual": {
-     "12": 6.16
+     "12": 15.0
     },
     "opponents": {},
     "pos_rank": 26,
@@ -29249,9 +29223,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 1.0,
@@ -29267,6 +29241,40 @@
      "games": 7
     },
     "blend_ppg": 13.32
+   },
+   {
+    "id": 8439,
+    "name": "Aaron Rodgers",
+    "position": "QB",
+    "pro_team": "None",
+    "injury_status": "ACTIVE",
+    "lineup_slot": "",
+    "percent_owned": 18.9,
+    "total_points": 148.74,
+    "avg_points": 14.87,
+    "proj_total": 0.0,
+    "proj_avg": 0.0,
+    "weekly_proj": {
+     "12": 0.0
+    },
+    "weekly_actual": {},
+    "opponents": {},
+    "pos_rank": 18,
+    "is_rookie": false,
+    "opp": {
+     "snap": 1.0,
+     "snap_avg": 0.91,
+     "ts": 0.0,
+     "ts_avg": 0.0,
+     "wopr_avg": 0.0,
+     "wtd_avg": 3.5,
+     "rz2": 0,
+     "ppg3": 12.16,
+     "xfp3": 14.9,
+     "trend": "→",
+     "games": 10
+    },
+    "blend_ppg": 13.47
    },
    {
     "id": 2578570,
@@ -29770,7 +29778,7 @@
     "pro_team": "None",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 7.99,
+    "percent_owned": 7.98,
     "total_points": 90.76,
     "avg_points": 8.25,
     "proj_total": 0.0,
@@ -29805,15 +29813,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 6.97,
-    "total_points": 2.16,
-    "avg_points": 0.36,
+    "total_points": 2.44,
+    "avg_points": 0.41,
     "proj_total": 14.09,
     "proj_avg": 7.05,
     "weekly_proj": {
      "12": 14.09
     },
     "weekly_actual": {
-     "12": 2.56
+     "12": 2.84
     },
     "opponents": {},
     "pos_rank": 71,
@@ -30028,9 +30036,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.11,
@@ -30278,9 +30286,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 1.0,
@@ -30529,7 +30537,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -31271,7 +31279,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 1.0,
      "snap_avg": 0.59,
@@ -31542,15 +31550,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 1.43,
-    "total_points": 13.5,
-    "avg_points": 2.7,
+    "total_points": 22.02,
+    "avg_points": 4.4,
     "proj_total": 86.4,
     "proj_avg": 12.34,
     "weekly_proj": {
      "12": 13.96
     },
     "weekly_actual": {
-     "12": 4.12
+     "12": 12.64
     },
     "opponents": {},
     "pos_rank": 51,
@@ -31765,9 +31773,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.83,
@@ -32016,7 +32024,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -32261,10 +32269,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 1.0,
      "snap_avg": 0.53,
@@ -32758,9 +32767,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 1.0,
@@ -33008,9 +33017,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.16,
@@ -33507,6 +33516,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.1,
      "snap_avg": 0.465,
@@ -33777,15 +33787,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 0.41,
-    "total_points": 12.74,
-    "avg_points": 6.37,
+    "total_points": 10.9,
+    "avg_points": 5.45,
     "proj_total": 12.7,
     "proj_avg": 6.35,
     "weekly_proj": {
      "12": 12.7
     },
     "weekly_actual": {
-     "12": 2.04
+     "12": 0.2
     },
     "opponents": {},
     "pos_rank": 50,
@@ -34000,9 +34010,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 1.0,
@@ -34061,15 +34071,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 0.3,
-    "total_points": 4.16,
-    "avg_points": 2.08,
+    "total_points": 4.72,
+    "avg_points": 2.36,
     "proj_total": 13.02,
     "proj_avg": 6.51,
     "weekly_proj": {
      "12": 13.02
     },
     "weekly_actual": {
-     "12": -0.8
+     "12": -0.24
     },
     "opponents": {},
     "pos_rank": 55,
@@ -34284,9 +34294,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.21,
@@ -34535,7 +34545,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.67,
      "snap_avg": 0.835,
@@ -34783,7 +34793,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.33,
      "snap_avg": 0.665,
@@ -35278,9 +35288,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 1.0,
@@ -35762,7 +35772,8 @@
     "this_week_opp": "vs NO",
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
-    "next_week_opp": "@ CLE"
+    "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6
    },
    {
     "id": 4714771,
@@ -35996,7 +36007,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.4
    },
    {
     "id": 4426875,
@@ -36957,7 +36968,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.4
    },
    {
     "id": 14163,
@@ -37191,7 +37202,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.05,
      "snap_avg": 0.04,
@@ -37439,7 +37450,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.14,
      "snap_avg": 0.14,
@@ -37684,9 +37695,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL"
    },
    {
@@ -38168,7 +38179,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5
+    "next_implied_total": 26.9
    },
    {
     "id": 4240703,
@@ -38403,6 +38414,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.23,
      "snap_avg": 0.145,
@@ -38897,9 +38909,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB"
    },
    {
@@ -39134,7 +39146,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.19,
      "snap_avg": 0.19,
@@ -39382,7 +39394,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": null,
      "snap_avg": null,
@@ -39899,7 +39911,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.11,
      "snap_avg": 0.11,
@@ -40657,10 +40669,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
-    "next_week_opp": "vs CIN"
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
+    "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7
    },
    {
     "id": 4431325,
@@ -40889,10 +40902,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
-    "next_week_opp": "vs CIN"
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
+    "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7
    },
    {
     "id": 4567747,
@@ -41376,7 +41390,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2
+    "next_implied_total": 27.3
    },
    {
     "id": 4573398,
@@ -41608,6 +41622,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.17,
      "snap_avg": 0.17,
@@ -41853,7 +41868,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0
+    "next_implied_total": 19.9
    },
    {
     "id": 4260394,
@@ -42084,9 +42099,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE"
    },
    {
@@ -42321,7 +42336,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0
+    "next_implied_total": 11.8
    },
    {
     "id": 4431465,
@@ -42552,9 +42567,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF"
    },
    {
@@ -42786,9 +42801,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.84,
@@ -43512,7 +43527,8 @@
     "implied_total": 20.3,
     "game_ou": 43.6,
     "opp_implied": 23.3,
-    "next_week_opp": "@ MIN"
+    "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9
    },
    {
     "id": 3059989,
@@ -43746,7 +43762,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.12,
      "snap_avg": 0.12,
@@ -43992,7 +44008,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0
+    "next_implied_total": 19.9
    },
    {
     "id": 4361418,
@@ -44474,9 +44490,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB"
    },
    {
@@ -44762,9 +44778,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI"
    },
    {
@@ -44775,8 +44791,8 @@
     "injury_status": "OUT",
     "lineup_slot": "",
     "percent_owned": 0.01,
-    "total_points": 0.0,
-    "avg_points": 0.0,
+    "total_points": 0,
+    "avg_points": 0,
     "proj_total": 0,
     "proj_avg": 0,
     "weekly_proj": {},
@@ -44997,7 +45013,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5
+    "next_implied_total": 26.9
    },
    {
     "id": 4036419,
@@ -45460,7 +45476,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2
+    "next_implied_total": 22.5
    },
    {
     "id": 4430431,
@@ -45691,9 +45707,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -45778,15 +45794,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 91.84,
-    "total_points": 111.7,
-    "avg_points": 10.15,
+    "total_points": 112.6,
+    "avg_points": 10.24,
     "proj_total": 76.21,
     "proj_avg": 10.89,
     "weekly_proj": {
      "12": 13.97
     },
     "weekly_actual": {
-     "12": 15.7
+     "12": 16.6
     },
     "opponents": {},
     "pos_rank": 28,
@@ -46001,9 +46017,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.55,
@@ -46028,7 +46044,7 @@
     "pro_team": "MIA",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 89.05,
+    "percent_owned": 89.04,
     "total_points": 122.1,
     "avg_points": 11.1,
     "proj_total": 84.39,
@@ -46253,7 +46269,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.72,
      "snap_avg": 0.72,
@@ -46277,16 +46293,16 @@
     "pro_team": "NE",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 89.02,
-    "total_points": 135.5,
-    "avg_points": 12.32,
+    "percent_owned": 89.01,
+    "total_points": 140.7,
+    "avg_points": 12.79,
     "proj_total": 85.49,
     "proj_avg": 12.21,
     "weekly_proj": {
      "12": 13.1
     },
     "weekly_actual": {
-     "12": 20.3
+     "12": 25.5
     },
     "opponents": {},
     "pos_rank": 21,
@@ -46501,9 +46517,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.44,
@@ -46752,7 +46768,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.44,
      "snap_avg": 0.44,
@@ -47000,6 +47016,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.39,
      "snap_avg": 0.39,
@@ -47247,7 +47264,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.36,
      "snap_avg": 0.37,
@@ -47494,9 +47511,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.28,
@@ -47745,7 +47762,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.35,
@@ -47768,7 +47785,7 @@
     "pro_team": "NYJ",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 65.12,
+    "percent_owned": 65.11,
     "total_points": 128.4,
     "avg_points": 10.7,
     "proj_total": 49.5,
@@ -48016,15 +48033,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 64.72,
-    "total_points": 68.9,
-    "avg_points": 9.84,
+    "total_points": 69.0,
+    "avg_points": 9.86,
     "proj_total": 73.19,
     "proj_avg": 10.46,
     "weekly_proj": {
      "12": 11.42
     },
     "weekly_actual": {
-     "12": 8.3
+     "12": 8.4
     },
     "opponents": {},
     "pos_rank": 44,
@@ -48239,9 +48256,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.41,
@@ -48490,7 +48507,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.45,
      "snap_avg": 0.45,
@@ -48739,6 +48756,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.42,
      "snap_avg": 0.42,
@@ -48761,7 +48779,7 @@
     "pro_team": "TB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 59.15,
+    "percent_owned": 59.14,
     "total_points": 73.5,
     "avg_points": 7.35,
     "proj_total": 63.6,
@@ -49009,7 +49027,7 @@
     "pro_team": "NO",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 55.6,
+    "percent_owned": 55.59,
     "total_points": 99.6,
     "avg_points": 9.96,
     "proj_total": 36.02,
@@ -49234,7 +49252,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.11,
      "snap_avg": 0.11,
@@ -49258,15 +49276,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 53.45,
-    "total_points": 76.5,
-    "avg_points": 7.65,
+    "total_points": 77.9,
+    "avg_points": 7.79,
     "proj_total": 11.56,
     "proj_avg": 1.65,
     "weekly_proj": {
      "12": 1.71
     },
     "weekly_actual": {
-     "12": 0.6
+     "12": 2.0
     },
     "opponents": {},
     "pos_rank": 34,
@@ -49481,9 +49499,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.22,
@@ -49732,7 +49750,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.01,
      "snap_avg": 0.08,
@@ -49755,7 +49773,7 @@
     "pro_team": "JAX",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 52.84,
+    "percent_owned": 52.83,
     "total_points": 81.8,
     "avg_points": 7.44,
     "proj_total": 48.59,
@@ -49980,7 +49998,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.38,
@@ -50003,16 +50021,16 @@
     "pro_team": "ARI",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 49.76,
-    "total_points": 107.5,
-    "avg_points": 8.96,
+    "percent_owned": 49.75,
+    "total_points": 107.2,
+    "avg_points": 8.93,
     "proj_total": 41.7,
     "proj_avg": 6.95,
     "weekly_proj": {
      "12": 8.32
     },
     "weekly_actual": {
-     "12": 13.1
+     "12": 12.8
     },
     "opponents": {},
     "pos_rank": 29,
@@ -50227,9 +50245,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 0.54,
@@ -50478,7 +50496,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.26,
      "snap_avg": 0.33,
@@ -50725,9 +50743,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.24,
@@ -50975,9 +50993,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.3,
@@ -51471,10 +51489,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.51,
      "snap_avg": 0.575,
@@ -51497,7 +51516,7 @@
     "pro_team": "CAR",
     "injury_status": "INJURY_RESERVE",
     "lineup_slot": "",
-    "percent_owned": 30.45,
+    "percent_owned": 30.44,
     "total_points": 9.3,
     "avg_points": 4.65,
     "proj_total": 27.92,
@@ -51723,6 +51742,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.3,
      "snap_avg": 0.245,
@@ -51970,7 +51990,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.07,
      "snap_avg": 0.16,
@@ -52218,7 +52238,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.05,
      "snap_avg": 0.405,
@@ -52466,6 +52486,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.5,
      "snap_avg": 0.5,
@@ -52736,7 +52757,7 @@
     "pro_team": "LV",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 16.28,
+    "percent_owned": 16.27,
     "total_points": 45.5,
     "avg_points": 4.14,
     "proj_total": 44.51,
@@ -52958,9 +52979,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.21,
@@ -52984,7 +53005,7 @@
     "pro_team": "NE",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 15.1,
+    "percent_owned": 15.09,
     "total_points": 34.8,
     "avg_points": 3.16,
     "proj_total": 40.81,
@@ -53208,9 +53229,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.42,
@@ -53706,9 +53727,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.48,
@@ -53957,7 +53978,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.43,
      "snap_avg": 0.43,
@@ -54205,7 +54226,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2
+    "next_implied_total": 27.3
    },
    {
     "id": 4430968,
@@ -54215,15 +54236,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 10.94,
-    "total_points": 57.3,
-    "avg_points": 5.21,
+    "total_points": 57.1,
+    "avg_points": 5.19,
     "proj_total": 46.89,
     "proj_avg": 6.7,
     "weekly_proj": {
      "12": 9.99
     },
     "weekly_actual": {
-     "12": 2.7
+     "12": 2.5
     },
     "opponents": {},
     "pos_rank": 48,
@@ -54438,9 +54459,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.43,
@@ -54465,15 +54486,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 10.59,
-    "total_points": 37.1,
-    "avg_points": 4.64,
+    "total_points": 38.0,
+    "avg_points": 4.75,
     "proj_total": 59.96,
     "proj_avg": 8.57,
     "weekly_proj": {
      "12": 9.02
     },
     "weekly_actual": {
-     "12": 0.4
+     "12": 1.3
     },
     "opponents": {},
     "pos_rank": 62,
@@ -54688,9 +54709,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.35,
@@ -55456,15 +55477,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 7.9,
-    "total_points": 36.7,
-    "avg_points": 3.34,
+    "total_points": 37.9,
+    "avg_points": 3.45,
     "proj_total": 16.52,
     "proj_avg": 8.26,
     "weekly_proj": {
      "12": 8.16
     },
     "weekly_actual": {
-     "12": 4.2
+     "12": 5.4
     },
     "opponents": {},
     "pos_rank": 66,
@@ -55679,9 +55700,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": null,
@@ -55929,9 +55950,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.03,
@@ -56180,7 +56201,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.385,
@@ -56428,7 +56449,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.26,
      "snap_avg": 0.26,
@@ -56451,7 +56472,7 @@
     "pro_team": "None",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 4.96,
+    "percent_owned": 4.95,
     "total_points": 38.6,
     "avg_points": 6.43,
     "proj_total": 0.0,
@@ -56957,7 +56978,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.1,
@@ -57699,7 +57720,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.18,
      "snap_avg": 0.18,
@@ -58440,9 +58461,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI"
    },
    {
@@ -58923,9 +58944,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.03,
@@ -59174,7 +59195,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.25,
      "snap_avg": 0.235,
@@ -59422,7 +59443,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.41,
      "snap_avg": 0.44,
@@ -59982,9 +60003,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.0,
@@ -60233,7 +60254,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -60292,7 +60313,7 @@
     "lineup_slot": "",
     "percent_owned": 0.45,
     "total_points": 6.0,
-    "avg_points": 0.75,
+    "avg_points": 0.67,
     "proj_total": 0.16,
     "proj_avg": 0.02,
     "weekly_proj": {
@@ -60514,9 +60535,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.09,
@@ -60997,9 +61018,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -61746,7 +61767,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.015,
@@ -62242,7 +62263,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.19,
      "snap_avg": 0.19,
@@ -62986,7 +63007,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -63250,6 +63271,255 @@
     "blend_ppg": 0.31
    },
    {
+    "id": 4685350,
+    "name": "Trevor Etienne",
+    "position": "RB",
+    "pro_team": "CAR",
+    "injury_status": "ACTIVE",
+    "lineup_slot": "",
+    "percent_owned": 0.26,
+    "total_points": 12.8,
+    "avg_points": 2.13,
+    "proj_total": 4.32,
+    "proj_avg": 0.62,
+    "weekly_proj": {
+     "12": 3.8
+    },
+    "weekly_actual": {},
+    "opponents": {},
+    "pos_rank": 92,
+    "is_rookie": false,
+    "bye": 5,
+    "nfl_games": {
+     "1": {
+      "opponent": "CHI",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-09-13",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     },
+     "2": {
+      "opponent": "ATL",
+      "is_home": false,
+      "home_team": "ATL",
+      "gameday": "2026-09-20",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "closed",
+      "surface": "fieldturf",
+      "stadium": "Mercedes-Benz Stadium"
+     },
+     "3": {
+      "opponent": "CLE",
+      "is_home": false,
+      "home_team": "CLE",
+      "gameday": "2026-09-27",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Huntington Bank Field"
+     },
+     "4": {
+      "opponent": "DET",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-10-04",
+      "weekday": "Sunday",
+      "gametime": "20:20",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     },
+     "6": {
+      "opponent": "PHI",
+      "is_home": false,
+      "home_team": "PHI",
+      "gameday": "2026-10-18",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Lincoln Financial Field"
+     },
+     "7": {
+      "opponent": "TB",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-10-25",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Bank of America Stadium"
+     },
+     "8": {
+      "opponent": "GB",
+      "is_home": false,
+      "home_team": "GB",
+      "gameday": "2026-10-29",
+      "weekday": "Thursday",
+      "gametime": "20:15",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Lambeau Field"
+     },
+     "9": {
+      "opponent": "DEN",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-11-08",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Bank of America Stadium"
+     },
+     "10": {
+      "opponent": "NO",
+      "is_home": false,
+      "home_team": "NO",
+      "gameday": "2026-11-15",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "dome",
+      "surface": "",
+      "stadium": "Caesars Superdome"
+     },
+     "11": {
+      "opponent": "BAL",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-11-22",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Bank of America Stadium"
+     },
+     "12": {
+      "opponent": "TB",
+      "is_home": false,
+      "home_team": "TB",
+      "gameday": "2026-11-30",
+      "weekday": "Monday",
+      "gametime": "20:15",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Raymond James Stadium"
+     },
+     "13": {
+      "opponent": "MIN",
+      "is_home": false,
+      "home_team": "MIN",
+      "gameday": "2026-12-06",
+      "weekday": "Sunday",
+      "gametime": "16:25",
+      "location": "Home",
+      "roof": "dome",
+      "surface": "sportturf",
+      "stadium": "U.S. Bank Stadium"
+     },
+     "14": {
+      "opponent": "NO",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-12-13",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     },
+     "15": {
+      "opponent": "CIN",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2026-12-20",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     },
+     "16": {
+      "opponent": "PIT",
+      "is_home": false,
+      "home_team": "PIT",
+      "gameday": "2026-12-27",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Acrisure Stadium"
+     },
+     "17": {
+      "opponent": "SEA",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2027-01-03",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     },
+     "18": {
+      "opponent": "ATL",
+      "is_home": true,
+      "home_team": "CAR",
+      "gameday": "2027-01-10",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Bank of America Stadium"
+     }
+    },
+    "this_week_opp": "@ TB",
+    "kickoff_jst": "火 10:15",
+    "venue_str": "屋外/天然芝",
+    "implied_total": 20.3,
+    "game_ou": 43.6,
+    "opp_implied": 23.3,
+    "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
+    "opp": {
+     "snap": 0.15,
+     "snap_avg": 0.155,
+     "ts": 0.033,
+     "ts_avg": 0.051,
+     "wopr_avg": 0.085,
+     "wtd_avg": 6.75,
+     "rz2": 2,
+     "ppg3": 2.767,
+     "xfp3": 3.133,
+     "trend": "↗↗",
+     "games": 6
+    },
+    "blend_ppg": 1.51
+   },
+   {
     "id": 4035886,
     "name": "Khalil Herbert",
     "position": "RB",
@@ -63498,254 +63768,6 @@
     "blend_ppg": 3.61
    },
    {
-    "id": 4685350,
-    "name": "Trevor Etienne",
-    "position": "RB",
-    "pro_team": "CAR",
-    "injury_status": "ACTIVE",
-    "lineup_slot": "",
-    "percent_owned": 0.25,
-    "total_points": 12.8,
-    "avg_points": 2.13,
-    "proj_total": 4.32,
-    "proj_avg": 0.62,
-    "weekly_proj": {
-     "12": 3.8
-    },
-    "weekly_actual": {},
-    "opponents": {},
-    "pos_rank": 92,
-    "is_rookie": false,
-    "bye": 5,
-    "nfl_games": {
-     "1": {
-      "opponent": "CHI",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-09-13",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     },
-     "2": {
-      "opponent": "ATL",
-      "is_home": false,
-      "home_team": "ATL",
-      "gameday": "2026-09-20",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "closed",
-      "surface": "fieldturf",
-      "stadium": "Mercedes-Benz Stadium"
-     },
-     "3": {
-      "opponent": "CLE",
-      "is_home": false,
-      "home_team": "CLE",
-      "gameday": "2026-09-27",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Huntington Bank Field"
-     },
-     "4": {
-      "opponent": "DET",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-10-04",
-      "weekday": "Sunday",
-      "gametime": "20:20",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     },
-     "6": {
-      "opponent": "PHI",
-      "is_home": false,
-      "home_team": "PHI",
-      "gameday": "2026-10-18",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Lincoln Financial Field"
-     },
-     "7": {
-      "opponent": "TB",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-10-25",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Bank of America Stadium"
-     },
-     "8": {
-      "opponent": "GB",
-      "is_home": false,
-      "home_team": "GB",
-      "gameday": "2026-10-29",
-      "weekday": "Thursday",
-      "gametime": "20:15",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Lambeau Field"
-     },
-     "9": {
-      "opponent": "DEN",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-11-08",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Bank of America Stadium"
-     },
-     "10": {
-      "opponent": "NO",
-      "is_home": false,
-      "home_team": "NO",
-      "gameday": "2026-11-15",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "dome",
-      "surface": "",
-      "stadium": "Caesars Superdome"
-     },
-     "11": {
-      "opponent": "BAL",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-11-22",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Bank of America Stadium"
-     },
-     "12": {
-      "opponent": "TB",
-      "is_home": false,
-      "home_team": "TB",
-      "gameday": "2026-11-30",
-      "weekday": "Monday",
-      "gametime": "20:15",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Raymond James Stadium"
-     },
-     "13": {
-      "opponent": "MIN",
-      "is_home": false,
-      "home_team": "MIN",
-      "gameday": "2026-12-06",
-      "weekday": "Sunday",
-      "gametime": "16:25",
-      "location": "Home",
-      "roof": "dome",
-      "surface": "sportturf",
-      "stadium": "U.S. Bank Stadium"
-     },
-     "14": {
-      "opponent": "NO",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-12-13",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     },
-     "15": {
-      "opponent": "CIN",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2026-12-20",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     },
-     "16": {
-      "opponent": "PIT",
-      "is_home": false,
-      "home_team": "PIT",
-      "gameday": "2026-12-27",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Acrisure Stadium"
-     },
-     "17": {
-      "opponent": "SEA",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2027-01-03",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     },
-     "18": {
-      "opponent": "ATL",
-      "is_home": true,
-      "home_team": "CAR",
-      "gameday": "2027-01-10",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Bank of America Stadium"
-     }
-    },
-    "this_week_opp": "@ TB",
-    "kickoff_jst": "火 10:15",
-    "venue_str": "屋外/天然芝",
-    "implied_total": 20.3,
-    "game_ou": 43.6,
-    "opp_implied": 23.3,
-    "next_week_opp": "@ MIN",
-    "opp": {
-     "snap": 0.15,
-     "snap_avg": 0.155,
-     "ts": 0.033,
-     "ts_avg": 0.051,
-     "wopr_avg": 0.085,
-     "wtd_avg": 6.75,
-     "rz2": 2,
-     "ppg3": 2.767,
-     "xfp3": 3.133,
-     "trend": "↗↗",
-     "games": 6
-    },
-    "blend_ppg": 1.51
-   },
-   {
     "id": 4832846,
     "name": "Demond Claiborne",
     "position": "RB",
@@ -63977,6 +63999,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.06,
      "snap_avg": 0.09,
@@ -64248,7 +64271,7 @@
     "lineup_slot": "",
     "percent_owned": 0.24,
     "total_points": 13.6,
-    "avg_points": 1.94,
+    "avg_points": 1.7,
     "proj_total": 5.43,
     "proj_avg": 0.78,
     "weekly_proj": {
@@ -64470,9 +64493,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.14,
@@ -64954,7 +64977,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.02,
@@ -65199,10 +65222,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.29,
      "snap_avg": 0.315,
@@ -65944,6 +65968,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -66438,7 +66463,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.2,
      "snap_avg": 0.135,
@@ -66453,6 +66478,253 @@
      "games": 6
     },
     "blend_ppg": 2.92
+   },
+   {
+    "id": 4690013,
+    "name": "Rasheen Ali",
+    "position": "RB",
+    "pro_team": "BAL",
+    "injury_status": "ACTIVE",
+    "lineup_slot": "",
+    "percent_owned": 0.13,
+    "total_points": 2.4,
+    "avg_points": 0.2,
+    "proj_total": 0.1,
+    "proj_avg": 0.02,
+    "weekly_proj": {
+     "12": 0.02
+    },
+    "weekly_actual": {
+     "12": 0.0
+    },
+    "opponents": {},
+    "pos_rank": 124,
+    "is_rookie": false,
+    "bye": 13,
+    "nfl_games": {
+     "1": {
+      "opponent": "IND",
+      "is_home": false,
+      "home_team": "IND",
+      "gameday": "2026-09-13",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "closed",
+      "surface": "fieldturf",
+      "stadium": "Lucas Oil Stadium"
+     },
+     "2": {
+      "opponent": "NO",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-09-20",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "M&T Bank Stadium"
+     },
+     "3": {
+      "opponent": "DAL",
+      "is_home": false,
+      "home_team": "DAL",
+      "gameday": "2026-09-27",
+      "weekday": "Sunday",
+      "gametime": "16:25",
+      "location": "Neutral",
+      "roof": "open",
+      "surface": "grass",
+      "stadium": "Maracana Stadium"
+     },
+     "4": {
+      "opponent": "TEN",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-10-04",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "M&T Bank Stadium"
+     },
+     "5": {
+      "opponent": "ATL",
+      "is_home": false,
+      "home_team": "ATL",
+      "gameday": "2026-10-11",
+      "weekday": "Sunday",
+      "gametime": "20:20",
+      "location": "Home",
+      "roof": "open",
+      "surface": "",
+      "stadium": "Mercedes-Benz Stadium"
+     },
+     "6": {
+      "opponent": "CLE",
+      "is_home": false,
+      "home_team": "CLE",
+      "gameday": "2026-10-18",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Huntington Bank Field"
+     },
+     "7": {
+      "opponent": "CIN",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-10-25",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "M&T Bank Stadium"
+     },
+     "8": {
+      "opponent": "BUF",
+      "is_home": false,
+      "home_team": "BUF",
+      "gameday": "2026-11-01",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Highmark Stadium"
+     },
+     "9": {
+      "opponent": "JAX",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-11-05",
+      "weekday": "Thursday",
+      "gametime": "20:15",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "M&T Bank Stadium"
+     },
+     "10": {
+      "opponent": "LAC",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-11-16",
+      "weekday": "Monday",
+      "gametime": "20:15",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "M&T Bank Stadium"
+     },
+     "11": {
+      "opponent": "CAR",
+      "is_home": false,
+      "home_team": "CAR",
+      "gameday": "2026-11-22",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "",
+      "stadium": "Bank of America Stadium"
+     },
+     "12": {
+      "opponent": "HOU",
+      "is_home": false,
+      "home_team": "HOU",
+      "gameday": "2026-11-29",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "closed",
+      "surface": "",
+      "stadium": "Reliant Stadium"
+     },
+     "14": {
+      "opponent": "TB",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-12-13",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "M&T Bank Stadium"
+     },
+     "15": {
+      "opponent": "PIT",
+      "is_home": false,
+      "home_team": "PIT",
+      "gameday": "2026-12-20",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "Acrisure Stadium"
+     },
+     "16": {
+      "opponent": "CLE",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2026-12-27",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "M&T Bank Stadium"
+     },
+     "17": {
+      "opponent": "CIN",
+      "is_home": false,
+      "home_team": "CIN",
+      "gameday": "2026-12-31",
+      "weekday": "Thursday",
+      "gametime": "20:15",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "fieldturf",
+      "stadium": "Paycor Stadium"
+     },
+     "18": {
+      "opponent": "PIT",
+      "is_home": true,
+      "home_team": "BAL",
+      "gameday": "2027-01-10",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "location": "Home",
+      "roof": "outdoors",
+      "surface": "grass",
+      "stadium": "M&T Bank Stadium"
+     }
+    },
+    "this_week_opp": "@ HOU",
+    "kickoff_jst": "月 03:00",
+    "venue_str": "ドーム",
+    "next_week_opp": "BYE",
+    "opp": {
+     "snap": 0.0,
+     "snap_avg": 0.0,
+     "ts": 0.0,
+     "ts_avg": 0.0,
+     "wopr_avg": 0.0,
+     "wtd_avg": 0.0,
+     "rz2": 0,
+     "ppg3": 0.167,
+     "xfp3": 1.1,
+     "trend": "→",
+     "games": 9
+    },
+    "blend_ppg": 0.7
    },
    {
     "id": 4239934,
@@ -66687,6 +66959,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.15,
      "snap_avg": 0.155,
@@ -66934,7 +67207,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.44,
      "snap_avg": 0.385,
@@ -66949,253 +67222,6 @@
      "games": 7
     },
     "blend_ppg": 4.68
-   },
-   {
-    "id": 4690013,
-    "name": "Rasheen Ali",
-    "position": "RB",
-    "pro_team": "BAL",
-    "injury_status": "ACTIVE",
-    "lineup_slot": "",
-    "percent_owned": 0.12,
-    "total_points": 2.4,
-    "avg_points": 0.2,
-    "proj_total": 0.1,
-    "proj_avg": 0.02,
-    "weekly_proj": {
-     "12": 0.02
-    },
-    "weekly_actual": {
-     "12": 0.0
-    },
-    "opponents": {},
-    "pos_rank": 124,
-    "is_rookie": false,
-    "bye": 13,
-    "nfl_games": {
-     "1": {
-      "opponent": "IND",
-      "is_home": false,
-      "home_team": "IND",
-      "gameday": "2026-09-13",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "closed",
-      "surface": "fieldturf",
-      "stadium": "Lucas Oil Stadium"
-     },
-     "2": {
-      "opponent": "NO",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-09-20",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "M&T Bank Stadium"
-     },
-     "3": {
-      "opponent": "DAL",
-      "is_home": false,
-      "home_team": "DAL",
-      "gameday": "2026-09-27",
-      "weekday": "Sunday",
-      "gametime": "16:25",
-      "location": "Neutral",
-      "roof": "open",
-      "surface": "grass",
-      "stadium": "Maracana Stadium"
-     },
-     "4": {
-      "opponent": "TEN",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-10-04",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "M&T Bank Stadium"
-     },
-     "5": {
-      "opponent": "ATL",
-      "is_home": false,
-      "home_team": "ATL",
-      "gameday": "2026-10-11",
-      "weekday": "Sunday",
-      "gametime": "20:20",
-      "location": "Home",
-      "roof": "open",
-      "surface": "",
-      "stadium": "Mercedes-Benz Stadium"
-     },
-     "6": {
-      "opponent": "CLE",
-      "is_home": false,
-      "home_team": "CLE",
-      "gameday": "2026-10-18",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Huntington Bank Field"
-     },
-     "7": {
-      "opponent": "CIN",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-10-25",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "M&T Bank Stadium"
-     },
-     "8": {
-      "opponent": "BUF",
-      "is_home": false,
-      "home_team": "BUF",
-      "gameday": "2026-11-01",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Highmark Stadium"
-     },
-     "9": {
-      "opponent": "JAX",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-11-05",
-      "weekday": "Thursday",
-      "gametime": "20:15",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "M&T Bank Stadium"
-     },
-     "10": {
-      "opponent": "LAC",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-11-16",
-      "weekday": "Monday",
-      "gametime": "20:15",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "M&T Bank Stadium"
-     },
-     "11": {
-      "opponent": "CAR",
-      "is_home": false,
-      "home_team": "CAR",
-      "gameday": "2026-11-22",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "",
-      "stadium": "Bank of America Stadium"
-     },
-     "12": {
-      "opponent": "HOU",
-      "is_home": false,
-      "home_team": "HOU",
-      "gameday": "2026-11-29",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "closed",
-      "surface": "",
-      "stadium": "Reliant Stadium"
-     },
-     "14": {
-      "opponent": "TB",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-12-13",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "M&T Bank Stadium"
-     },
-     "15": {
-      "opponent": "PIT",
-      "is_home": false,
-      "home_team": "PIT",
-      "gameday": "2026-12-20",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "Acrisure Stadium"
-     },
-     "16": {
-      "opponent": "CLE",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2026-12-27",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "M&T Bank Stadium"
-     },
-     "17": {
-      "opponent": "CIN",
-      "is_home": false,
-      "home_team": "CIN",
-      "gameday": "2026-12-31",
-      "weekday": "Thursday",
-      "gametime": "20:15",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "fieldturf",
-      "stadium": "Paycor Stadium"
-     },
-     "18": {
-      "opponent": "PIT",
-      "is_home": true,
-      "home_team": "BAL",
-      "gameday": "2027-01-10",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "location": "Home",
-      "roof": "outdoors",
-      "surface": "grass",
-      "stadium": "M&T Bank Stadium"
-     }
-    },
-    "this_week_opp": "@ HOU",
-    "kickoff_jst": "月 03:00",
-    "venue_str": "ドーム",
-    "next_week_opp": "BYE",
-    "opp": {
-     "snap": 0.0,
-     "snap_avg": 0.0,
-     "ts": 0.0,
-     "ts_avg": 0.0,
-     "wopr_avg": 0.0,
-     "wtd_avg": 0.0,
-     "rz2": 0,
-     "ppg3": 0.167,
-     "xfp3": 1.1,
-     "trend": "→",
-     "games": 9
-    },
-    "blend_ppg": 0.7
    },
    {
     "id": 4383396,
@@ -67693,9 +67719,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.2,
@@ -68440,6 +68466,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.03,
      "snap_avg": 0.015,
@@ -68705,7 +68732,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.22,
      "snap_avg": 0.22,
@@ -68952,9 +68979,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI"
    }
   ],
@@ -69440,7 +69467,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.93,
      "snap_avg": 0.855,
@@ -69689,7 +69716,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.99,
      "snap_avg": 0.955,
@@ -69937,9 +69964,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.78,
@@ -70189,7 +70216,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.66,
      "snap_avg": 0.595,
@@ -70437,7 +70464,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.79,
      "snap_avg": 0.705,
@@ -70462,15 +70489,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 82.55,
-    "total_points": 96.8,
-    "avg_points": 12.1,
+    "total_points": 98.7,
+    "avg_points": 12.34,
     "proj_total": 78.97,
     "proj_avg": 11.28,
     "weekly_proj": {
      "12": 9.91
     },
     "weekly_actual": {
-     "12": 2.8
+     "12": 4.7
     },
     "opponents": {},
     "pos_rank": 43,
@@ -70685,9 +70712,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.52,
@@ -70936,7 +70963,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.83,
      "snap_avg": 0.83,
@@ -70960,7 +70987,7 @@
     "pro_team": "LAR",
     "injury_status": "INJURY_RESERVE",
     "lineup_slot": "",
-    "percent_owned": 77.64,
+    "percent_owned": 77.63,
     "total_points": 173.6,
     "avg_points": 24.8,
     "proj_total": 0.0,
@@ -71209,7 +71236,7 @@
     "pro_team": "KC",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 77.11,
+    "percent_owned": 77.1,
     "total_points": 102.6,
     "avg_points": 8.55,
     "proj_total": 57.23,
@@ -71681,9 +71708,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.47,
@@ -71707,7 +71734,7 @@
     "pro_team": "CAR",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 73.54,
+    "percent_owned": 73.51,
     "total_points": 95.0,
     "avg_points": 10.56,
     "proj_total": 65.98,
@@ -71933,6 +71960,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.85,
      "snap_avg": 0.825,
@@ -71956,7 +71984,7 @@
     "pro_team": "CLE",
     "injury_status": "QUESTIONABLE",
     "lineup_slot": "",
-    "percent_owned": 73.25,
+    "percent_owned": 73.16,
     "total_points": 105.3,
     "avg_points": 10.53,
     "proj_total": 70.11,
@@ -72178,10 +72206,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.85,
      "snap_avg": 0.89,
@@ -72204,7 +72233,7 @@
     "pro_team": "CLE",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 72.09,
+    "percent_owned": 72.1,
     "total_points": 100.1,
     "avg_points": 10.01,
     "proj_total": 74.38,
@@ -72426,10 +72455,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.79,
      "snap_avg": 0.86,
@@ -72926,7 +72956,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.7,
      "snap_avg": 0.685,
@@ -73174,6 +73204,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.96,
      "snap_avg": 0.97,
@@ -73196,16 +73227,16 @@
     "pro_team": "WSH",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 58.29,
-    "total_points": 97.4,
-    "avg_points": 8.85,
+    "percent_owned": 58.28,
+    "total_points": 99.1,
+    "avg_points": 9.01,
     "proj_total": 78.99,
     "proj_avg": 11.28,
     "weekly_proj": {
      "12": 11.53
     },
     "weekly_actual": {
-     "12": 3.6
+     "12": 5.3
     },
     "opponents": {},
     "pos_rank": 44,
@@ -73420,9 +73451,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.84,
@@ -73919,9 +73950,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.64,
@@ -73946,7 +73977,7 @@
     "pro_team": "LV",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 47.94,
+    "percent_owned": 47.93,
     "total_points": 118.2,
     "avg_points": 10.75,
     "proj_total": 50.71,
@@ -74168,9 +74199,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.8,
@@ -74420,7 +74451,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.46,
      "snap_avg": 0.46,
@@ -74916,7 +74947,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.51,
      "snap_avg": 0.51,
@@ -75187,7 +75218,7 @@
     "pro_team": "DAL",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 39.29,
+    "percent_owned": 39.28,
     "total_points": 105.0,
     "avg_points": 8.75,
     "proj_total": 41.03,
@@ -75659,7 +75690,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.75,
      "snap_avg": 0.75,
@@ -75907,7 +75938,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.77,
      "snap_avg": 0.855,
@@ -76177,7 +76208,7 @@
     "pro_team": "NE",
     "injury_status": "INJURY_RESERVE",
     "lineup_slot": "",
-    "percent_owned": 36.97,
+    "percent_owned": 36.96,
     "total_points": 58.1,
     "avg_points": 9.68,
     "proj_total": 0.0,
@@ -76401,9 +76432,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.03,
@@ -76652,7 +76683,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.55,
@@ -76675,7 +76706,7 @@
     "pro_team": "TB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 35.82,
+    "percent_owned": 35.81,
     "total_points": 62.2,
     "avg_points": 6.22,
     "proj_total": 41.74,
@@ -77148,7 +77179,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.82,
      "snap_avg": 0.82,
@@ -77642,9 +77673,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 0.83,
@@ -77894,7 +77925,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.89,
      "snap_avg": 0.89,
@@ -78166,7 +78197,7 @@
     "pro_team": "MIA",
     "injury_status": "QUESTIONABLE",
     "lineup_slot": "",
-    "percent_owned": 29.73,
+    "percent_owned": 29.72,
     "total_points": 99.56,
     "avg_points": 9.05,
     "proj_total": 55.83,
@@ -78391,7 +78422,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.88,
      "snap_avg": 0.88,
@@ -78638,9 +78669,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.1,
@@ -78889,7 +78920,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0
+    "next_implied_total": 23.1
    },
    {
     "id": 4429025,
@@ -79122,9 +79153,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.77,
@@ -79148,7 +79179,7 @@
     "pro_team": "None",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 20.23,
+    "percent_owned": 20.22,
     "total_points": 0.0,
     "avg_points": 0.0,
     "proj_total": 0,
@@ -79391,7 +79422,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.39,
      "snap_avg": 0.39,
@@ -79639,9 +79670,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -79875,9 +79906,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.44,
@@ -80126,7 +80157,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.03,
      "snap_avg": 0.3,
@@ -80149,7 +80180,7 @@
     "pro_team": "LAR",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 16.47,
+    "percent_owned": 16.46,
     "total_points": 55.2,
     "avg_points": 5.02,
     "proj_total": 51.68,
@@ -80399,15 +80430,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 15.77,
-    "total_points": 58.3,
-    "avg_points": 9.72,
+    "total_points": 70.5,
+    "avg_points": 10.07,
     "proj_total": 53.9,
     "proj_avg": 7.7,
     "weekly_proj": {
      "12": 8.29
     },
     "weekly_actual": {
-     "12": 0.0
+     "12": 12.2
     },
     "opponents": {},
     "pos_rank": 70,
@@ -80622,9 +80653,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.92,
@@ -80896,7 +80927,7 @@
     "pro_team": "None",
     "injury_status": "QUESTIONABLE",
     "lineup_slot": "",
-    "percent_owned": 11.97,
+    "percent_owned": 11.96,
     "total_points": 0.0,
     "avg_points": 0.0,
     "proj_total": 0,
@@ -81408,7 +81439,7 @@
     "pro_team": "LV",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 8.57,
+    "percent_owned": 8.58,
     "total_points": 43.5,
     "avg_points": 6.21,
     "proj_total": 32.85,
@@ -81630,9 +81661,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.79,
@@ -81882,7 +81913,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.59,
      "snap_avg": 0.57,
@@ -82402,7 +82433,7 @@
     "pro_team": "CLE",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 7.27,
+    "percent_owned": 7.3,
     "total_points": 48.2,
     "avg_points": 4.82,
     "proj_total": 36.21,
@@ -82624,10 +82655,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.54,
      "snap_avg": 0.61,
@@ -82648,7 +82680,7 @@
     "name": "Treylon Burks",
     "position": "WR",
     "pro_team": "WSH",
-    "injury_status": "QUESTIONABLE",
+    "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 7.07,
     "total_points": 57.0,
@@ -82874,9 +82906,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.72,
@@ -82901,15 +82933,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 7.06,
-    "total_points": 80.0,
-    "avg_points": 7.27,
+    "total_points": 82.0,
+    "avg_points": 7.45,
     "proj_total": 35.63,
     "proj_avg": 5.09,
     "weekly_proj": {
      "12": 5.06
     },
     "weekly_actual": {
-     "12": 11.8
+     "12": 13.8
     },
     "opponents": {},
     "pos_rank": 60,
@@ -83124,9 +83156,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.61,
@@ -83870,7 +83902,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.1,
      "snap_avg": 0.395,
@@ -84612,7 +84644,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.56,
      "snap_avg": 0.625,
@@ -85355,6 +85387,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.78,
      "snap_avg": 0.78,
@@ -85602,7 +85635,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.61,
@@ -85626,15 +85659,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 3.43,
-    "total_points": 69.8,
-    "avg_points": 6.98,
+    "total_points": 72.2,
+    "avg_points": 7.22,
     "proj_total": 42.63,
     "proj_avg": 6.09,
     "weekly_proj": {
      "12": 6.5
     },
     "weekly_actual": {
-     "12": 4.2
+     "12": 6.6
     },
     "opponents": {},
     "pos_rank": 63,
@@ -85849,9 +85882,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.68,
@@ -86100,7 +86133,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.31,
      "snap_avg": 0.4,
@@ -86593,9 +86626,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.83,
@@ -87092,6 +87125,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.36,
      "snap_avg": 0.36,
@@ -87339,6 +87373,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.16,
      "snap_avg": 0.16,
@@ -87833,9 +87868,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -88069,9 +88104,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.51,
@@ -88321,7 +88356,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2
+    "next_implied_total": 22.5
    },
    {
     "id": 5123663,
@@ -88555,7 +88590,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.59,
      "snap_avg": 0.495,
@@ -88802,9 +88837,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.14,
@@ -89052,9 +89087,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -89536,7 +89571,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.63,
      "snap_avg": 0.63,
@@ -90278,9 +90313,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.52,
@@ -90529,7 +90564,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.08,
      "snap_avg": 0.165,
@@ -90777,6 +90812,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.09,
      "snap_avg": 0.09,
@@ -91023,9 +91059,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 0.31,
@@ -91274,7 +91310,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.76,
      "snap_avg": 0.56,
@@ -92017,7 +92053,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.17,
      "snap_avg": 0.19,
@@ -92265,7 +92301,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.155,
@@ -92514,6 +92550,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.5,
      "snap_avg": 0.515,
@@ -93009,6 +93046,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.72,
      "snap_avg": 0.72,
@@ -93255,9 +93293,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.39,
@@ -94026,7 +94064,7 @@
     "pro_team": "WSH",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 64.71,
+    "percent_owned": 64.7,
     "total_points": 63.0,
     "avg_points": 7.0,
     "proj_total": 64.55,
@@ -94250,9 +94288,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.72,
@@ -94748,7 +94786,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.82,
      "snap_avg": 0.82,
@@ -94995,9 +95033,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.56,
@@ -95021,7 +95059,7 @@
     "pro_team": "PIT",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 44.85,
+    "percent_owned": 44.84,
     "total_points": 100.6,
     "avg_points": 9.15,
     "proj_total": 46.81,
@@ -95246,7 +95284,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.75,
      "snap_avg": 0.665,
@@ -95494,6 +95532,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.47,
      "snap_avg": 0.47,
@@ -95516,7 +95555,7 @@
     "pro_team": "NO",
     "injury_status": "OUT",
     "lineup_slot": "",
-    "percent_owned": 30.7,
+    "percent_owned": 30.69,
     "total_points": 83.7,
     "avg_points": 8.37,
     "proj_total": 32.03,
@@ -95741,7 +95780,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.53,
@@ -96236,7 +96275,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.55,
      "snap_avg": 0.55,
@@ -96259,7 +96298,7 @@
     "pro_team": "LV",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 27.68,
+    "percent_owned": 27.88,
     "total_points": 87.0,
     "avg_points": 7.91,
     "proj_total": 38.38,
@@ -96481,9 +96520,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.67,
@@ -96507,7 +96546,7 @@
     "pro_team": "CAR",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 26.97,
+    "percent_owned": 27.05,
     "total_points": 88.5,
     "avg_points": 8.85,
     "proj_total": 52.38,
@@ -96733,6 +96772,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.46,
      "snap_avg": 0.535,
@@ -97003,15 +97043,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 10.61,
-    "total_points": 68.9,
-    "avg_points": 6.26,
+    "total_points": 72.1,
+    "avg_points": 6.55,
     "proj_total": 53.32,
     "proj_avg": 7.62,
     "weekly_proj": {
      "12": 7.49
     },
     "weekly_actual": {
-     "12": 1.2
+     "12": 4.4
     },
     "opponents": {},
     "pos_rank": 27,
@@ -97226,9 +97266,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.84,
@@ -97973,7 +98013,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.58,
      "snap_avg": 0.535,
@@ -98490,7 +98530,7 @@
     "pro_team": "TB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 4.14,
+    "percent_owned": 4.18,
     "total_points": 45.9,
     "avg_points": 4.59,
     "proj_total": 51.07,
@@ -98963,7 +99003,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.54,
      "snap_avg": 0.495,
@@ -98987,15 +99027,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 3.03,
-    "total_points": 52.1,
-    "avg_points": 5.79,
+    "total_points": 59.2,
+    "avg_points": 5.92,
     "proj_total": 45.48,
     "proj_avg": 6.5,
     "weekly_proj": {
      "12": 6.94
     },
     "weekly_actual": {
-     "12": 0.0
+     "12": 7.1
     },
     "opponents": {},
     "pos_rank": 34,
@@ -99210,9 +99250,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.63,
@@ -99956,7 +99996,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.6,
      "snap_avg": 0.6,
@@ -100203,9 +100243,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.21,
@@ -100453,9 +100493,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.42,
@@ -100706,6 +100746,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.83,
      "snap_avg": 0.75,
@@ -100953,6 +100994,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.27,
      "snap_avg": 0.52,
@@ -101447,7 +101489,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.55,
      "snap_avg": 0.645,
@@ -101695,7 +101737,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.68,
      "snap_avg": 0.68,
@@ -102685,6 +102727,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.48,
      "snap_avg": 0.48,
@@ -102931,9 +102974,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -103414,9 +103457,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.32,
@@ -103666,6 +103709,7 @@
     "game_ou": 43.6,
     "opp_implied": 23.3,
     "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9,
     "opp": {
      "snap": 0.42,
      "snap_avg": 0.46,
@@ -104160,7 +104204,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5,
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.25,
      "snap_avg": 0.235,
@@ -104408,7 +104452,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.49,
      "snap_avg": 0.615,
@@ -104656,7 +104700,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5,
+    "next_implied_total": 26.6,
     "opp": {
      "snap": 0.91,
      "snap_avg": 0.685,
@@ -104904,6 +104948,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.28,
      "snap_avg": 0.4,
@@ -105151,7 +105196,8 @@
     "implied_total": 20.3,
     "game_ou": 43.6,
     "opp_implied": 23.3,
-    "next_week_opp": "@ MIN"
+    "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9
    },
    {
     "id": 4426844,
@@ -105162,7 +105208,7 @@
     "lineup_slot": "",
     "percent_owned": 0.09,
     "total_points": 41.6,
-    "avg_points": 3.78,
+    "avg_points": 3.47,
     "proj_total": 21.6,
     "proj_avg": 3.6,
     "weekly_proj": {
@@ -105384,9 +105430,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 0.57,
@@ -105635,7 +105681,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.49,
      "snap_avg": 0.49,
@@ -105882,9 +105928,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.35,
@@ -106629,7 +106675,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.54,
      "snap_avg": 0.565,
@@ -106876,9 +106922,9 @@
     "this_week_opp": "vs NE",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB",
     "opp": {
      "snap": 0.5,
@@ -107608,6 +107654,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.41,
      "snap_avg": 0.505,
@@ -107855,7 +107902,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0,
+    "next_implied_total": 19.9,
     "opp": {
      "snap": 0.29,
      "snap_avg": 0.29,
@@ -108102,9 +108149,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG",
     "opp": {
      "snap": 0.48,
@@ -108830,9 +108877,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE",
     "opp": {
      "snap": 0.5,
@@ -109575,7 +109622,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.29,
      "snap_avg": 0.29,
@@ -110070,7 +110117,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.45,
      "snap_avg": 0.535,
@@ -110315,10 +110362,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
     "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.32,
@@ -110566,7 +110614,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2,
+    "next_implied_total": 27.3,
     "opp": {
      "snap": 0.13,
      "snap_avg": 0.21,
@@ -110814,7 +110862,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.24,
      "snap_avg": 0.24,
@@ -111062,7 +111110,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5
+    "next_implied_total": 25.6
    },
    {
     "id": 4426496,
@@ -111296,7 +111344,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ PIT",
-    "next_implied_total": 22.2,
+    "next_implied_total": 22.5,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -112038,7 +112086,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5,
+    "next_implied_total": 26.9,
     "opp": {
      "snap": 0.37,
      "snap_avg": 0.39,
@@ -112285,9 +112333,9 @@
     "this_week_opp": "@ SF",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 21.2,
-    "game_ou": 37.8,
-    "opp_implied": 16.6,
+    "implied_total": 26.6,
+    "game_ou": 39.3,
+    "opp_implied": 12.7,
     "next_week_opp": "vs DAL",
     "opp": {
      "snap": 0.48,
@@ -112536,6 +112584,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6,
     "opp": {
      "snap": 0.26,
      "snap_avg": 0.26,
@@ -112800,9 +112849,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.31,
@@ -113298,7 +113347,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5
+    "next_implied_total": 25.6
    },
    {
     "id": 4035020,
@@ -114027,7 +114076,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0
+    "next_implied_total": 11.8
    },
    {
     "id": 2468609,
@@ -114527,7 +114576,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0,
+    "next_implied_total": 11.8,
     "opp": {
      "snap": 0.09,
      "snap_avg": 0.09,
@@ -114775,7 +114824,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ CHI",
-    "next_implied_total": 23.0,
+    "next_implied_total": 23.1,
     "opp": {
      "snap": 0.1,
      "snap_avg": 0.1,
@@ -115503,9 +115552,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI",
     "opp": {
      "snap": 0.41,
@@ -115754,7 +115803,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.4,
     "opp": {
      "snap": 0.15,
      "snap_avg": 0.105,
@@ -116001,9 +116050,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF",
     "opp": {
      "snap": 0.26,
@@ -116483,9 +116532,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN",
     "opp": {
      "snap": 0.0,
@@ -117228,6 +117277,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs CAR",
+    "next_implied_total": 24.0,
     "opp": {
      "snap": 0.58,
      "snap_avg": 0.58,
@@ -117472,10 +117522,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
-    "next_week_opp": "vs CIN"
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
+    "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7
    }
   ],
   "D/ST": [
@@ -117716,7 +117767,7 @@
      "season": 2026
     },
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.4
    },
    {
     "id": -16025,
@@ -117726,15 +117777,15 @@
     "injury_status": "",
     "lineup_slot": "",
     "percent_owned": 66.48,
-    "total_points": 90.0,
-    "avg_points": 8.18,
+    "total_points": 89.0,
+    "avg_points": 8.09,
     "proj_total": 54.02,
     "proj_avg": 3.18,
     "weekly_proj": {
      "12": 7.39
     },
     "weekly_actual": {
-     "12": 9.0
+     "12": 8.0
     },
     "opponents": {},
     "pos_rank": 5,
@@ -117954,9 +118005,9 @@
      "to_g": 1.6,
      "season": 2026
     },
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -118206,15 +118257,15 @@
     "injury_status": "",
     "lineup_slot": "",
     "percent_owned": 61.55,
-    "total_points": 59.0,
-    "avg_points": 5.36,
+    "total_points": 61.0,
+    "avg_points": 5.55,
     "proj_total": 32.47,
     "proj_avg": 1.91,
     "weekly_proj": {
      "12": 8.01
     },
     "weekly_actual": {
-     "12": 10.0
+     "12": 12.0
     },
     "opponents": {},
     "pos_rank": 19,
@@ -118434,9 +118485,9 @@
      "to_g": 0.9,
      "season": 2026
     },
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN"
    },
    {
@@ -118914,7 +118965,7 @@
      "season": 2026
     },
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5
+    "next_implied_total": 26.6
    },
    {
     "id": -16033,
@@ -119391,7 +119442,7 @@
      "season": 2026
     },
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2
+    "next_implied_total": 27.3
    },
    {
     "id": -16027,
@@ -119400,7 +119451,7 @@
     "pro_team": "TB",
     "injury_status": "",
     "lineup_slot": "",
-    "percent_owned": 41.98,
+    "percent_owned": 41.97,
     "total_points": 92.0,
     "avg_points": 9.2,
     "proj_total": 46.69,
@@ -119868,7 +119919,8 @@
      "to_g": 1.8,
      "season": 2026
     },
-    "next_week_opp": "@ CLE"
+    "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6
    },
    {
     "id": -16005,
@@ -120104,10 +120156,11 @@
      "to_g": 1.3,
      "season": 2026
     },
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
-    "next_week_opp": "vs CIN"
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
+    "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7
    },
    {
     "id": -16020,
@@ -120583,9 +120636,9 @@
      "to_g": 1.9,
      "season": 2026
     },
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF"
    },
    {
@@ -120595,7 +120648,7 @@
     "pro_team": "PHI",
     "injury_status": "",
     "lineup_slot": "",
-    "percent_owned": 26.41,
+    "percent_owned": 26.42,
     "total_points": 35.0,
     "avg_points": 3.18,
     "proj_total": 33.75,
@@ -120833,7 +120886,7 @@
     "pro_team": "GB",
     "injury_status": "",
     "lineup_slot": "",
-    "percent_owned": 24.84,
+    "percent_owned": 24.83,
     "total_points": 73.0,
     "avg_points": 6.64,
     "proj_total": 32.85,
@@ -121063,7 +121116,7 @@
      "season": 2026
     },
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5
+    "next_implied_total": 25.6
    },
    {
     "id": -16024,
@@ -121073,15 +121126,15 @@
     "injury_status": "",
     "lineup_slot": "",
     "percent_owned": 21.66,
-    "total_points": 45.0,
-    "avg_points": 4.09,
+    "total_points": 42.0,
+    "avg_points": 3.82,
     "proj_total": 25.7,
     "proj_avg": 1.51,
     "weekly_proj": {
      "12": 6.94
     },
     "weekly_actual": {
-     "12": 9.0
+     "12": 6.0
     },
     "opponents": {},
     "pos_rank": 26,
@@ -121301,9 +121354,9 @@
      "to_g": 2.0,
      "season": 2026
     },
-    "implied_total": 18.0,
-    "game_ou": 43.5,
-    "opp_implied": 25.5,
+    "implied_total": 14.3,
+    "game_ou": 46.8,
+    "opp_implied": 32.5,
     "next_week_opp": "@ TB"
    },
    {
@@ -121551,7 +121604,7 @@
     "pro_team": "CAR",
     "injury_status": "",
     "lineup_slot": "",
-    "percent_owned": 14.25,
+    "percent_owned": 14.23,
     "total_points": 43.0,
     "avg_points": 4.3,
     "proj_total": 32.86,
@@ -121781,7 +121834,8 @@
     "implied_total": 20.3,
     "game_ou": 43.6,
     "opp_implied": 23.3,
-    "next_week_opp": "@ MIN"
+    "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9
    },
    {
     "id": -16011,
@@ -122255,9 +122309,9 @@
      "to_g": 1.2,
      "season": 2026
     },
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE"
    },
    {
@@ -122497,7 +122551,7 @@
      "season": 2026
     },
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0
+    "next_implied_total": 19.9
    },
    {
     "id": -16015,
@@ -122736,7 +122790,7 @@
      "season": 2026
     },
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0
+    "next_implied_total": 11.8
    },
    {
     "id": -16010,
@@ -122745,7 +122799,7 @@
     "pro_team": "TEN",
     "injury_status": "",
     "lineup_slot": "",
-    "percent_owned": 2.02,
+    "percent_owned": 2.03,
     "total_points": 21.0,
     "avg_points": 1.91,
     "proj_total": 17.98,
@@ -123451,9 +123505,9 @@
      "to_g": 0.7,
      "season": 2026
     },
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI"
    }
   ],
@@ -123465,7 +123519,7 @@
     "pro_team": "IND",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 69.91,
+    "percent_owned": 69.9,
     "total_points": 127.0,
     "avg_points": 10.58,
     "proj_total": 56.34,
@@ -123923,7 +123977,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs HOU",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.4
    },
    {
     "id": 4689936,
@@ -124157,7 +124211,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ ATL",
-    "next_implied_total": 27.2
+    "next_implied_total": 27.3
    },
    {
     "id": 3055899,
@@ -124400,7 +124454,7 @@
     "pro_team": "NYG",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 37.25,
+    "percent_owned": 37.24,
     "total_points": 101.0,
     "avg_points": 9.18,
     "proj_total": 73.18,
@@ -124633,7 +124687,7 @@
     "pro_team": "TB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 33.89,
+    "percent_owned": 33.88,
     "total_points": 102.0,
     "avg_points": 10.2,
     "proj_total": 62.57,
@@ -125100,7 +125154,7 @@
     "pro_team": "LV",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 31.69,
+    "percent_owned": 31.68,
     "total_points": 102.0,
     "avg_points": 9.27,
     "proj_total": 49.55,
@@ -125322,9 +125376,9 @@
     "this_week_opp": "@ CLE",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 15.9,
-    "game_ou": 38.0,
-    "opp_implied": 22.1,
+    "implied_total": 15.6,
+    "game_ou": 37.3,
+    "opp_implied": 21.7,
     "next_week_opp": "BYE"
    },
    {
@@ -125335,15 +125389,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 31.26,
-    "total_points": 65.0,
-    "avg_points": 5.91,
+    "total_points": 64.0,
+    "avg_points": 5.82,
     "proj_total": 46.5,
     "proj_avg": 6.64,
     "weekly_proj": {
      "12": 6.29
     },
     "weekly_actual": {
-     "12": 3.0
+     "12": 2.0
     },
     "opponents": {},
     "pos_rank": 27,
@@ -125558,9 +125612,9 @@
     "this_week_opp": "vs SEA",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 16.6,
-    "game_ou": 37.8,
-    "opp_implied": 21.2,
+    "implied_total": 12.7,
+    "game_ou": 39.3,
+    "opp_implied": 26.6,
     "next_week_opp": "@ NYG"
    },
    {
@@ -125795,7 +125849,7 @@
     "kickoff_jst": "金 03:00",
     "venue_str": "ドーム",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 26.5
+    "next_implied_total": 26.6
    },
    {
     "id": 4360234,
@@ -126028,7 +126082,8 @@
     "this_week_opp": "vs NO",
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
-    "next_week_opp": "@ CLE"
+    "next_week_opp": "@ CLE",
+    "next_implied_total": 25.6
    },
    {
     "id": 4697745,
@@ -126037,7 +126092,7 @@
     "pro_team": "BAL",
     "injury_status": "INJURY_RESERVE",
     "lineup_slot": "",
-    "percent_owned": 16.15,
+    "percent_owned": 16.14,
     "total_points": 66.0,
     "avg_points": 8.25,
     "proj_total": 0.0,
@@ -126494,9 +126549,9 @@
     "this_week_opp": "vs WAS",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 17.4,
-    "game_ou": 41.0,
-    "opp_implied": 23.6,
+    "implied_total": 15.3,
+    "game_ou": 34.3,
+    "opp_implied": 19.0,
     "next_week_opp": "vs PHI"
    },
    {
@@ -126526,7 +126581,7 @@
     "pro_team": "DEN",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 14.08,
+    "percent_owned": 14.07,
     "total_points": 82.0,
     "avg_points": 7.45,
     "proj_total": 52.2,
@@ -126751,7 +126806,7 @@
     "kickoff_jst": "土 05:00",
     "venue_str": "屋外",
     "next_week_opp": "vs MIA",
-    "next_implied_total": 27.5
+    "next_implied_total": 26.9
    },
    {
     "id": 4258620,
@@ -126982,10 +127037,11 @@
     "this_week_opp": "vs LV",
     "kickoff_jst": "月 10:20",
     "venue_str": "屋外/天然芝",
-    "implied_total": 22.1,
-    "game_ou": 38.0,
-    "opp_implied": 15.9,
-    "next_week_opp": "vs CIN"
+    "implied_total": 21.7,
+    "game_ou": 37.3,
+    "opp_implied": 15.6,
+    "next_week_opp": "vs CIN",
+    "next_implied_total": 19.7
    },
    {
     "id": 5081335,
@@ -126995,15 +127051,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 7.96,
-    "total_points": 95.0,
-    "avg_points": 8.64,
+    "total_points": 94.0,
+    "avg_points": 8.55,
     "proj_total": 68.74,
     "proj_avg": 9.82,
     "weekly_proj": {
      "12": 10.21
     },
     "weekly_actual": {
-     "12": 1.0
+     "12": 0.0
     },
     "opponents": {},
     "pos_rank": 13,
@@ -127218,9 +127274,9 @@
     "this_week_opp": "@ ARI",
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外/天然芝",
-    "implied_total": 23.6,
-    "game_ou": 41.0,
-    "opp_implied": 17.4,
+    "implied_total": 19.0,
+    "game_ou": 34.3,
+    "opp_implied": 15.3,
     "next_week_opp": "@ TEN"
    },
    {
@@ -127455,7 +127511,8 @@
     "implied_total": 20.3,
     "game_ou": 43.6,
     "opp_implied": 23.3,
-    "next_week_opp": "@ MIN"
+    "next_week_opp": "@ MIN",
+    "next_implied_total": 18.9
    },
    {
     "id": 4869461,
@@ -127464,7 +127521,7 @@
     "pro_team": "GB",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 5.43,
+    "percent_owned": 5.42,
     "total_points": 81.0,
     "avg_points": 7.36,
     "proj_total": 48.14,
@@ -127689,7 +127746,7 @@
     "kickoff_jst": "木 10:00",
     "venue_str": "ドーム",
     "next_week_opp": "@ NO",
-    "next_implied_total": 25.5
+    "next_implied_total": 25.6
    },
    {
     "id": 3050478,
@@ -128185,15 +128242,15 @@
     "injury_status": "ACTIVE",
     "lineup_slot": "",
     "percent_owned": 0.88,
-    "total_points": 61.0,
-    "avg_points": 5.55,
+    "total_points": 62.0,
+    "avg_points": 5.64,
     "proj_total": 47.06,
     "proj_avg": 6.72,
     "weekly_proj": {
      "12": 6.95
     },
     "weekly_actual": {
-     "12": 2.0
+     "12": 3.0
     },
     "opponents": {},
     "pos_rank": 28,
@@ -128408,9 +128465,9 @@
     "this_week_opp": "@ LAC",
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム/人工芝",
-    "implied_total": 25.5,
-    "game_ou": 43.5,
-    "opp_implied": 18.0,
+    "implied_total": 32.5,
+    "game_ou": 46.8,
+    "opp_implied": 14.3,
     "next_week_opp": "vs BUF"
    },
    {
@@ -128645,7 +128702,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs GB",
-    "next_implied_total": 20.0
+    "next_implied_total": 19.9
    },
    {
     "id": 4243371,
@@ -129112,7 +129169,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ DEN",
-    "next_implied_total": 12.0
+    "next_implied_total": 11.8
    },
    {
     "id": 4259619,
