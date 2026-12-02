@@ -2764,6 +2764,20 @@
    "action": "TRADE_RECEIVED",
    "player": "George Kittle",
    "bid": 0
+  },
+  {
+   "date": 1796132695032,
+   "team": "Imaginary Blue",
+   "action": "DROPPED",
+   "player": "Jordan Love",
+   "bid": 0
+  },
+  {
+   "date": 1796136861637,
+   "team": "Jollibees",
+   "action": "DROPPED",
+   "player": "Giants D/ST",
+   "bid": 0
   }
  ]
 }
