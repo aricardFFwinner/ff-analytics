@@ -2995,6 +2995,20 @@
    "action": "TRADE_RECEIVED",
    "player": "Tee Higgins",
    "bid": 0
+  },
+  {
+   "date": 1796569973204,
+   "team": "Imaginary Blue",
+   "action": "FA ADDED",
+   "player": "Rome Odunze",
+   "bid": 0
+  },
+  {
+   "date": 1796569973204,
+   "team": "Imaginary Blue",
+   "action": "DROPPED",
+   "player": "Cam Skattebo",
+   "bid": 0
   }
  ]
 }
