@@ -842,7 +842,7 @@
      "weather_str": "13°C 風5m/s 雨1%",
      "wind_warn": false,
      "next_week_opp": "vs JAX",
-     "next_implied_total": 22.3,
+     "next_implied_total": 22.2,
      "opp": {
       "snap": 0.83,
       "snap_avg": 0.83,
@@ -1326,7 +1326,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -1380,7 +1380,7 @@
      },
      "this_week_opp": "vs BUF",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "weather_str": "0°C 風2m/s 雨0%",
      "wind_warn": false,
      "next_week_opp": "vs MIA",
@@ -1655,7 +1655,7 @@
      "weather_str": "14°C 風5m/s 雨1%",
      "wind_warn": false,
      "next_week_opp": "vs NO",
-     "next_implied_total": 25.7,
+     "next_implied_total": 25.8,
      "opp": {
       "snap": 0.8,
       "snap_avg": 0.8,
@@ -2197,7 +2197,7 @@
      "weather_str": "13°C 風5m/s 雨1%",
      "wind_warn": false,
      "next_week_opp": "vs JAX",
-     "next_implied_total": 22.3
+     "next_implied_total": 22.2
     },
     {
      "id": 4685278,
@@ -2748,7 +2748,7 @@
      "name": "Tucker Kraft",
      "position": "TE",
      "pro_team": "GB",
-     "injury_status": "OUT",
+     "injury_status": "QUESTIONABLE",
      "lineup_slot": "TE",
      "percent_owned": 85.55,
      "total_points": 109.1,
@@ -2939,7 +2939,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -2993,7 +2993,7 @@
      },
      "this_week_opp": "vs BUF",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "weather_str": "0°C 風2m/s 雨0%",
      "wind_warn": false,
      "next_week_opp": "vs MIA",
@@ -3544,7 +3544,7 @@
       "season": 2026
      },
      "next_week_opp": "vs JAX",
-     "next_implied_total": 22.3
+     "next_implied_total": 22.2
     },
     {
      "id": 4426385,
@@ -5457,7 +5457,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ TB",
-     "next_implied_total": 19.2,
+     "next_implied_total": 19.3,
      "opp": {
       "snap": 0.82,
       "snap_avg": 0.82,
@@ -6254,7 +6254,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "vs JAX",
-     "next_implied_total": 22.3,
+     "next_implied_total": 22.2,
      "opp": {
       "snap": 1.0,
       "snap_avg": 1.0,
@@ -10026,7 +10026,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ ARI",
-     "next_implied_total": 24.3,
+     "next_implied_total": 23.9,
      "opp": {
       "snap": 0.35,
       "snap_avg": 0.35,
@@ -10506,7 +10506,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -10560,7 +10560,7 @@
      },
      "this_week_opp": "vs BUF",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs MIA",
      "next_implied_total": 28.5,
      "opp": {
@@ -11312,7 +11312,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -11366,7 +11366,7 @@
      },
      "this_week_opp": "@ GB",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs CHI",
      "next_implied_total": 27.9
     },
@@ -13205,7 +13205,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -13259,7 +13259,7 @@
      },
      "this_week_opp": "@ GB",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs CHI",
      "next_implied_total": 27.9,
      "opp": {
@@ -13741,7 +13741,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -13795,7 +13795,7 @@
      },
      "this_week_opp": "@ GB",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs CHI",
      "next_implied_total": 27.9,
      "opp": {
@@ -14009,7 +14009,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -14063,7 +14063,7 @@
      },
      "this_week_opp": "vs BUF",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs MIA",
      "next_implied_total": 28.5,
      "opp": {
@@ -15394,7 +15394,7 @@
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外",
      "next_week_opp": "vs DAL",
-     "next_implied_total": 28.3,
+     "next_implied_total": 27.9,
      "opp": {
       "snap": 0.83,
       "snap_avg": 0.83,
@@ -15662,7 +15662,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ TB",
-     "next_implied_total": 19.2,
+     "next_implied_total": 19.3,
      "opp": {
       "snap": 0.58,
       "snap_avg": 0.58,
@@ -16727,7 +16727,7 @@
      "kickoff_jst": "月 06:25",
      "venue_str": "屋外",
      "next_week_opp": "vs DAL",
-     "next_implied_total": 28.3,
+     "next_implied_total": 27.9,
      "opp": {
       "snap": 0.57,
       "snap_avg": 0.57,
@@ -17039,7 +17039,7 @@
      "kickoff_jst": "月 06:05",
      "venue_str": "ドーム",
      "next_week_opp": "vs DEN",
-     "next_implied_total": 19.3,
+     "next_implied_total": 19.5,
      "opp": {
       "snap": 0.64,
       "snap_avg": 0.64,
@@ -17251,7 +17251,7 @@
        "gametime": "20:20",
        "location": "Home",
        "roof": "outdoors",
-       "surface": "grass",
+       "surface": "",
        "stadium": "Lambeau Field"
       },
       "15": {
@@ -17305,7 +17305,7 @@
      },
      "this_week_opp": "@ GB",
      "kickoff_jst": "月 10:20",
-     "venue_str": "屋外/天然芝",
+     "venue_str": "屋外",
      "next_week_opp": "vs CHI",
      "next_implied_total": 27.9,
      "opp": {
@@ -17837,7 +17837,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ ARI",
-     "next_implied_total": 24.3,
+     "next_implied_total": 23.9,
      "opp": {
       "snap": 0.76,
       "snap_avg": 0.76,
@@ -19969,7 +19969,7 @@
      "kickoff_jst": "金 10:15",
      "venue_str": "屋外",
      "next_week_opp": "@ KC",
-     "next_implied_total": 14.3,
+     "next_implied_total": 14.2,
      "opp": {
       "snap": 0.77,
       "snap_avg": 0.805,
@@ -22142,7 +22142,7 @@
      "kickoff_jst": "月 06:05",
      "venue_str": "ドーム",
      "next_week_opp": "vs DEN",
-     "next_implied_total": 19.3,
+     "next_implied_total": 19.5,
      "opp": {
       "snap": 0.19,
       "snap_avg": 0.19,
@@ -22673,7 +22673,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "vs NO",
-     "next_implied_total": 25.7,
+     "next_implied_total": 25.8,
      "opp": {
       "snap": 0.67,
       "snap_avg": 0.67,
@@ -22946,7 +22946,7 @@
       "season": 2026
      },
      "next_week_opp": "@ LV",
-     "next_implied_total": 24.8
+     "next_implied_total": 25.0
     },
     {
      "id": 2473037,
@@ -25043,7 +25043,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ LV",
-     "next_implied_total": 24.8,
+     "next_implied_total": 25.0,
      "opp": {
       "snap": 0.61,
       "snap_avg": 0.61,
@@ -25311,7 +25311,7 @@
      "kickoff_jst": "月 03:00",
      "venue_str": "屋外",
      "next_week_opp": "@ LV",
-     "next_implied_total": 24.8,
+     "next_implied_total": 25.0,
      "opp": {
       "snap": 0.55,
       "snap_avg": 0.55,
@@ -25756,7 +25756,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -25810,7 +25810,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -26060,7 +26060,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -26804,7 +26804,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.84,
      "snap_avg": 0.84,
@@ -27052,7 +27052,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.17,
      "snap_avg": 0.49,
@@ -27549,7 +27549,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -28045,7 +28045,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.9,
      "snap_avg": 0.95,
@@ -28541,7 +28541,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -30030,7 +30030,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -31575,7 +31575,7 @@
     "pro_team": "PIT",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 3.55,
+    "percent_owned": 3.56,
     "total_points": 24.4,
     "avg_points": 3.05,
     "proj_total": 61.22,
@@ -32049,7 +32049,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -33041,7 +33041,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 1.0,
      "snap_avg": 1.0,
@@ -35013,7 +35013,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.1,
      "snap_avg": 0.55,
@@ -36287,7 +36287,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3
+    "next_implied_total": 27.9
    },
    {
     "id": 15168,
@@ -37432,7 +37432,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -37486,7 +37486,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -38664,7 +38664,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -38718,7 +38718,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -38968,7 +38968,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.52,
@@ -39451,7 +39451,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.16,
      "snap_avg": 0.16,
@@ -40195,7 +40195,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.16,
      "snap_avg": 0.16,
@@ -40944,7 +40944,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.11,
      "snap_avg": 0.11,
@@ -42176,7 +42176,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.3
    },
    {
     "id": 4431325,
@@ -42640,7 +42640,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.3
    },
    {
     "id": 16760,
@@ -42892,7 +42892,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": null,
      "snap_avg": null,
@@ -43604,7 +43604,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.05,
      "snap_avg": 0.05,
@@ -45286,7 +45286,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3
+    "next_implied_total": 23.9
    },
    {
     "id": 4240858,
@@ -45836,7 +45836,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8
+    "next_implied_total": 25.0
    },
    {
     "id": 4036419,
@@ -46300,7 +46300,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3
+    "next_implied_total": 22.2
    },
    {
     "id": 2574511,
@@ -46874,7 +46874,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.4,
      "snap_avg": 0.4,
@@ -48116,7 +48116,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.25,
      "snap_avg": 0.25,
@@ -48364,7 +48364,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.53,
      "snap_avg": 0.53,
@@ -48861,7 +48861,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.61,
      "snap_avg": 0.61,
@@ -49110,7 +49110,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.45,
      "snap_avg": 0.51,
@@ -49630,7 +49630,7 @@
     "pro_team": "JAX",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 43.58,
+    "percent_owned": 43.57,
     "total_points": 85.0,
     "avg_points": 7.08,
     "proj_total": 0.0,
@@ -50600,7 +50600,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": null,
      "snap_avg": null,
@@ -51345,7 +51345,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.08,
      "snap_avg": 0.08,
@@ -51593,7 +51593,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.24,
      "snap_avg": 0.24,
@@ -53769,7 +53769,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -53823,7 +53823,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -54073,7 +54073,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.49,
      "snap_avg": 0.49,
@@ -54817,7 +54817,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.33,
      "snap_avg": 0.33,
@@ -55810,7 +55810,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.1,
      "snap_avg": 0.135,
@@ -58222,7 +58222,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -58276,7 +58276,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -58470,7 +58470,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -58524,7 +58524,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -58792,7 +58792,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.13,
@@ -59288,7 +59288,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -59480,7 +59480,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -59534,7 +59534,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -60204,7 +60204,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -60258,7 +60258,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -60858,7 +60858,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.04,
      "snap_avg": 0.04,
@@ -61106,7 +61106,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.22,
      "snap_avg": 0.22,
@@ -62098,7 +62098,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.11,
      "snap_avg": 0.11,
@@ -66290,7 +66290,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.13,
      "snap_avg": 0.065,
@@ -66786,7 +66786,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.19,
      "snap_avg": 0.19,
@@ -67034,7 +67034,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -68280,7 +68280,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.0,
@@ -69270,7 +69270,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.28,
      "snap_avg": 0.28,
@@ -70266,7 +70266,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.74,
      "snap_avg": 0.735,
@@ -71512,7 +71512,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.43,
      "snap_avg": 0.43,
@@ -72201,7 +72201,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -72255,7 +72255,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -72754,7 +72754,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.47,
      "snap_avg": 0.69,
@@ -73251,7 +73251,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.93,
      "snap_avg": 0.945,
@@ -73500,7 +73500,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.52,
@@ -73748,7 +73748,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.7,
      "snap_avg": 0.7,
@@ -74742,7 +74742,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.38,
      "snap_avg": 0.38,
@@ -75488,7 +75488,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.65,
      "snap_avg": 0.65,
@@ -75737,7 +75737,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.42,
      "snap_avg": 0.49,
@@ -75985,7 +75985,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.93,
      "snap_avg": 0.93,
@@ -76234,7 +76234,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.67,
      "snap_avg": 0.67,
@@ -76483,7 +76483,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.74,
      "snap_avg": 0.505,
@@ -76731,7 +76731,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.695,
@@ -78964,7 +78964,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.86,
      "snap_avg": 0.86,
@@ -79213,7 +79213,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.8,
      "snap_avg": 0.8,
@@ -79946,7 +79946,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.92,
      "snap_avg": 0.92,
@@ -81130,7 +81130,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -81184,7 +81184,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -81434,7 +81434,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.9,
      "snap_avg": 0.795,
@@ -82619,7 +82619,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -82673,7 +82673,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -83669,7 +83669,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.32,
      "snap_avg": 0.32,
@@ -85172,7 +85172,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.09,
      "snap_avg": 0.09,
@@ -85669,7 +85669,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.57,
      "snap_avg": 0.57,
@@ -85918,7 +85918,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.61,
@@ -86415,7 +86415,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.31,
      "snap_avg": 0.4,
@@ -87160,7 +87160,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.83,
      "snap_avg": 0.83,
@@ -87690,7 +87690,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.55,
      "snap_avg": 0.55,
@@ -88668,7 +88668,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3
+    "next_implied_total": 22.2
    },
    {
     "id": 4430656,
@@ -89398,7 +89398,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.25,
      "snap_avg": 0.25,
@@ -91606,7 +91606,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.29,
      "snap_avg": 0.215,
@@ -92294,7 +92294,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -92348,7 +92348,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -93088,7 +93088,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.24,
      "snap_avg": 0.24,
@@ -93111,7 +93111,7 @@
     "pro_team": "ARI",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 0.51,
+    "percent_owned": 0.52,
     "total_points": 33.8,
     "avg_points": 3.76,
     "proj_total": 34.94,
@@ -93774,7 +93774,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -93828,7 +93828,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -94824,7 +94824,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.76,
      "snap_avg": 0.71,
@@ -95095,7 +95095,7 @@
     "pro_team": "JAX",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 46.14,
+    "percent_owned": 46.15,
     "total_points": 95.9,
     "avg_points": 8.72,
     "proj_total": 31.52,
@@ -96066,7 +96066,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.56,
      "snap_avg": 0.56,
@@ -96314,7 +96314,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.91,
      "snap_avg": 0.91,
@@ -96805,7 +96805,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.33,
      "snap_avg": 0.33,
@@ -97302,7 +97302,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.76,
      "snap_avg": 0.76,
@@ -97550,7 +97550,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.52,
      "snap_avg": 0.52,
@@ -97798,7 +97798,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.85,
      "snap_avg": 0.85,
@@ -98047,7 +98047,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.61,
      "snap_avg": 0.61,
@@ -98295,7 +98295,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.83,
      "snap_avg": 0.83,
@@ -98791,7 +98791,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.26,
      "snap_avg": 0.42,
@@ -99062,7 +99062,7 @@
     "pro_team": "PIT",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 4.37,
+    "percent_owned": 4.38,
     "total_points": 75.5,
     "avg_points": 6.29,
     "proj_total": 20.16,
@@ -99536,7 +99536,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.78,
      "snap_avg": 0.78,
@@ -99728,7 +99728,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -99782,7 +99782,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -100032,7 +100032,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.4,
      "snap_avg": 0.4,
@@ -103004,7 +103004,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.44,
      "snap_avg": 0.44,
@@ -104912,7 +104912,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -104966,7 +104966,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5,
     "opp": {
@@ -106208,7 +106208,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.55,
      "snap_avg": 0.55,
@@ -106946,7 +106946,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.65,
      "snap_avg": 0.65,
@@ -107386,7 +107386,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -107440,7 +107440,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -108186,7 +108186,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2,
+    "next_implied_total": 19.3,
     "opp": {
      "snap": 0.3,
      "snap_avg": 0.3,
@@ -108682,7 +108682,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.5,
      "snap_avg": 0.5,
@@ -110156,7 +110156,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3,
+    "next_implied_total": 27.9,
     "opp": {
      "snap": 0.21,
      "snap_avg": 0.445,
@@ -110404,7 +110404,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.31,
      "snap_avg": 0.38,
@@ -111644,7 +111644,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs JAX",
-    "next_implied_total": 22.3,
+    "next_implied_total": 22.2,
     "opp": {
      "snap": 0.02,
      "snap_avg": 0.02,
@@ -111892,7 +111892,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3,
+    "next_implied_total": 23.9,
     "opp": {
      "snap": 0.21,
      "snap_avg": 0.21,
@@ -112140,7 +112140,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8,
+    "next_implied_total": 25.0,
     "opp": {
      "snap": 0.45,
      "snap_avg": 0.45,
@@ -112388,7 +112388,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3,
+    "next_implied_total": 19.5,
     "opp": {
      "snap": 0.5,
      "snap_avg": 0.5,
@@ -112580,7 +112580,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -112634,7 +112634,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5
    },
@@ -114146,7 +114146,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.22,
      "snap_avg": 0.22,
@@ -114586,7 +114586,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -114640,7 +114640,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5
    },
@@ -115125,7 +115125,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7,
+    "next_implied_total": 25.8,
     "opp": {
      "snap": 0.0,
      "snap_avg": 0.005,
@@ -115856,7 +115856,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3,
+    "next_implied_total": 14.2,
     "opp": {
      "snap": 0.03,
      "snap_avg": 0.04,
@@ -116776,7 +116776,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -116830,7 +116830,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs CHI",
     "next_implied_total": 27.9,
     "opp": {
@@ -118539,7 +118539,7 @@
      "season": 2026
     },
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3
+    "next_implied_total": 27.9
    },
    {
     "id": -16002,
@@ -118716,7 +118716,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -118770,7 +118770,7 @@
     },
     "this_week_opp": "@ GB",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "dst_opp_metrics": {
      "games": 13,
      "sk_g": 2.2,
@@ -119017,7 +119017,7 @@
      "season": 2026
     },
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7
+    "next_implied_total": 25.8
    },
    {
     "id": -16012,
@@ -120150,7 +120150,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -120204,7 +120204,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "dst_opp_metrics": {
      "games": 13,
      "sk_g": 1.8,
@@ -120690,7 +120690,7 @@
      "season": 2026
     },
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3
+    "next_implied_total": 14.2
    },
    {
     "id": -16029,
@@ -121168,7 +121168,7 @@
      "season": 2026
     },
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3
+    "next_implied_total": 19.5
    },
    {
     "id": -16028,
@@ -121885,7 +121885,7 @@
      "season": 2026
     },
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3
+    "next_implied_total": 23.9
    },
    {
     "id": -16024,
@@ -122829,7 +122829,7 @@
      "season": 2026
     },
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.3
    },
    {
     "id": -16022,
@@ -123545,7 +123545,7 @@
     "pro_team": "DAL",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 84.58,
+    "percent_owned": 84.57,
     "total_points": 115.0,
     "avg_points": 8.85,
     "proj_total": 38.85,
@@ -124007,7 +124007,7 @@
     "pro_team": "PIT",
     "injury_status": "ACTIVE",
     "lineup_slot": "",
-    "percent_owned": 60.19,
+    "percent_owned": 60.2,
     "total_points": 112.0,
     "avg_points": 9.33,
     "proj_total": 39.04,
@@ -124701,7 +124701,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ ARI",
-    "next_implied_total": 24.3
+    "next_implied_total": 23.9
    },
    {
     "id": 5082424,
@@ -125637,7 +125637,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "vs NO",
-    "next_implied_total": 25.7
+    "next_implied_total": 25.8
    },
    {
     "id": 4034949,
@@ -126339,7 +126339,7 @@
     "kickoff_jst": "月 06:05",
     "venue_str": "ドーム",
     "next_week_opp": "vs DEN",
-    "next_implied_total": 19.3
+    "next_implied_total": 19.5
    },
    {
     "id": 4574716,
@@ -126827,7 +126827,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ LV",
-    "next_implied_total": 24.8
+    "next_implied_total": 25.0
    },
    {
     "id": 4258620,
@@ -127701,7 +127701,7 @@
       "gametime": "20:20",
       "location": "Home",
       "roof": "outdoors",
-      "surface": "grass",
+      "surface": "",
       "stadium": "Lambeau Field"
      },
      "15": {
@@ -127755,7 +127755,7 @@
     },
     "this_week_opp": "vs BUF",
     "kickoff_jst": "月 10:20",
-    "venue_str": "屋外/天然芝",
+    "venue_str": "屋外",
     "next_week_opp": "vs MIA",
     "next_implied_total": 28.5
    },
@@ -128693,7 +128693,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3
+    "next_implied_total": 27.9
    },
    {
     "id": 10621,
@@ -128947,7 +128947,7 @@
     "kickoff_jst": "金 10:15",
     "venue_str": "屋外",
     "next_week_opp": "@ KC",
-    "next_implied_total": 14.3
+    "next_implied_total": 14.2
    },
    {
     "id": 5208518,
@@ -129181,7 +129181,7 @@
     "kickoff_jst": "月 03:00",
     "venue_str": "屋外",
     "next_week_opp": "@ TB",
-    "next_implied_total": 19.2
+    "next_implied_total": 19.3
    },
    {
     "id": 3051909,
@@ -129649,7 +129649,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3
+    "next_implied_total": 27.9
    },
    {
     "id": 4243371,
@@ -130661,7 +130661,7 @@
     "kickoff_jst": "月 06:25",
     "venue_str": "屋外",
     "next_week_opp": "vs DAL",
-    "next_implied_total": 28.3
+    "next_implied_total": 27.9
    },
    {
     "id": 3821683,
