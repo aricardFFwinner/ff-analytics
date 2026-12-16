@@ -3422,6 +3422,20 @@
    "action": "DROPPED",
    "player": "Brandon Aubrey",
    "bid": 0
+  },
+  {
+   "date": 1797385133217,
+   "team": "Jollibees",
+   "action": "DROPPED",
+   "player": "Bears D/ST",
+   "bid": 0
+  },
+  {
+   "date": 1797385156809,
+   "team": "Jollibees",
+   "action": "DROPPED",
+   "player": "Omarion Hampton",
+   "bid": 0
   }
  ]
 }
