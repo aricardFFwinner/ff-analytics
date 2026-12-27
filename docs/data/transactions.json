@@ -4094,6 +4094,20 @@
    "action": "FA ADDED",
    "player": "Jared Goff",
    "bid": 0
+  },
+  {
+   "date": 1798371254380,
+   "team": "Imaginary Blue feat. o.j.o",
+   "action": "FA ADDED",
+   "player": "Spencer Rattler",
+   "bid": 0
+  },
+  {
+   "date": 1798371254380,
+   "team": "Imaginary Blue feat. o.j.o",
+   "action": "DROPPED",
+   "player": "Gunnar Helm",
+   "bid": 0
   }
  ]
 }
