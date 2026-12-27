@@ -525,37 +525,37 @@
   }
  },
  "16": {
-  "generated_at": "2026-12-23 18:56",
+  "generated_at": "2026-12-27 19:27",
   "teams": {
    "1": {
-    "champ_pct": 7.0,
+    "champ_pct": 7.2,
     "playoff_pct": 100.0,
-    "power": 134.2
+    "power": 133.4
    },
    "2": {
-    "champ_pct": 24.1,
+    "champ_pct": 24.5,
     "playoff_pct": 100.0,
-    "power": 134.7
+    "power": 136.3
    },
    "3": {
-    "champ_pct": 7.0,
+    "champ_pct": 2.8,
     "playoff_pct": 100.0,
-    "power": 131.1
+    "power": 121.4
    },
    "4": {
-    "champ_pct": 45.2,
+    "champ_pct": 51.9,
     "playoff_pct": 100.0,
-    "power": 146.4
+    "power": 150.1
    },
    "5": {
-    "champ_pct": 4.5,
+    "champ_pct": 4.4,
     "playoff_pct": 100.0,
-    "power": 125.2
+    "power": 126.0
    },
    "6": {
-    "champ_pct": 12.1,
+    "champ_pct": 9.3,
     "playoff_pct": 100.0,
-    "power": 137.2
+    "power": 135.6
    }
   }
  }
